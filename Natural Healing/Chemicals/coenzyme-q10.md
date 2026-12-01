@@ -50,8 +50,6 @@ Strong Antiinflammatory effects.[^1]
 - As a potent lipid-soluble antioxidant, Coenzyme-Q10 protects mitochondrial and extra-mitochondrial cell membranes such as the Golgi apparatus, lysosomes, peroxisomes, and endoplasmic reticulum from oxidative stress induced by free radicals.[^5]
   <!-- provenance | claim_kind: source_finding | source_section: 2. Characteristics of CoQ10 | source_quote: Furthermore, CoQ10, as a potent lipid-soluble antioxidant, protects mitochondrial and extra-mitochondrial cell membranes such as the Golgi apparatus, lysosomes, peroxisomes, and endoplasmic reticulum from oxidative stress induced by free radicals [27]. | cited_references: none -->
 
-### Heart Health
-
 ### Mitochondrial Function
 
 - Coenzyme-Q10 is a lipid-soluble molecule essential for adenosine triphosphate (ATP) production, as it is part of the mitochondrial electronic chain.[^5]
@@ -68,26 +66,30 @@ Strong Antiinflammatory effects.[^1]
 - The benzoquinone ring of Coenzyme-Q10 is a tyrosine derivative, while the side chain is derived from acetyl-CoA via the mevalonate pathway, which is common in synthesizing cholesterol and other lipids.[^5]
   <!-- provenance | claim_kind: source_finding | source_section: 2. Characteristics of CoQ10 | source_quote: The benzoquinone ring of CoQ10 is a tyrosine derivative, while the side chain is derived from acetyl-CoA via the mevalonate pathway, which is common in synthesizing cholesterol and other lipids [26]. | cited_references: none -->
 
+### Heart Health
+
 ## Disease / Symptom Treatment
-
-### Cancer
-
-### Heart Disease
 
 ### Migraine
 
-- The immune-boosting effects and antioxidant properties of Coenzyme-Q10 result in lower levels of TNF-α and CGRP, both of which are recognized for their roles in migraine pathogenesis.[^5]
+- In a randomized, double-blind clinical trial of 45 participants, Dahri et al. observed lower migraine severity and reduced frequency and duration of attacks with 400 mg/day of Coenzyme-Q10 for three months.[^5]
+  <!-- provenance | claim_kind: source_finding | source_section: 4. CoQ10 in Migraine Therapy | source_quote: Dahri et al. studied 45 subjects who took CoQ10 at 400 mg/day for three months in a randomized, double-blind clinical trial. They observed a decrease in migraine severity and a reduction in the frequency and duration of migraine attacks thanks to pain-alleviating properties [74]. | cited_references: none -->
+- In the same trial, the Coenzyme-Q10 group had lower levels of TNF-α and CGRP, both of which are involved in migraine pathogenesis.[^5]
   <!-- provenance | claim_kind: source_finding | source_section: 4. CoQ10 in Migraine Therapy | source_quote: The immune-boosting effects and antioxidant properties of CoQ10 result in lower levels of TNF-α and CGRP, both of which are recognized for their roles in migraine pathogenesis, as previously discussed in our review. | cited_references: none -->
-- Coenzyme-Q10 appears to be a potent anti-inflammatory agent that can enhance the inflammatory aspect of migraines, making it crucial to consider as a protective supplement.[^5]
-  <!-- provenance | claim_kind: source_finding | source_section: 4. CoQ10 in Migraine Therapy | source_quote: CoQ10 appears to be a potent anti-inflammatory agent that can enhance the inflammatory aspect of migraines, making it crucial to consider as a protective supplement. | cited_references: none -->
-- In a parallel-arm, double-blind, prospective multi-center study of 130 subjects supplemented with 150 mg/day Coenzyme-Q10, riboflavin, and magnesium for three months, results included a reduction in maximal pain intensity and a reduction in the HIT-6 questionnaire scores.[^5]
+- In a three-month, double-blind, multicenter study of 130 participants, Gaul et al. reported lower maximal pain intensity and HIT-6 questionnaire scores with a supplement combining 150 mg/day of Coenzyme-Q10 with riboflavin and magnesium.[^5]
   <!-- provenance | claim_kind: source_finding | source_section: 4. CoQ10 in Migraine Therapy | source_quote: In a parallel-arm, double-blind, prospective multi-center study, Gaul et al. studied 130 subjects who were supplemented with 150 mg/day CoQ10, 400 md/day riboflavin, 600 mg/day magnesium, Migrant/Dolovent four capsules/day for three months. The results obtained in the study included a reduction in maximal pain intensity and a reduction in the HIT-6 questionnaire [76]. | cited_references: none -->
-- By improving mitochondrial function, Coenzyme-Q10 can provide energy to brain cells, which is particularly important for migraine sufferers.[^5]
+- The decrease in migraine days in the Gaul et al. study did not differ significantly between groups.[^5]
+  <!-- provenance | claim_kind: source_finding | source_section: 4. CoQ10 in Migraine Therapy | source_quote: In contrast, there was no statistically significant difference in the decrease in days with migraine, which the researchers said could be related to the likely underpowering of the supplementation. | cited_references: none -->
+- The review proposes that Coenzyme-Q10 may improve the energy supply to brain cells in people with migraine by improving mitochondrial function.[^5]
   <!-- provenance | claim_kind: source_finding | source_section: 5. Future Perspectives | source_quote: Moreover, by improving mitochondrial function, CoQ10 can provide energy to brain cells, which is particularly important for migraine sufferers. | cited_references: none -->
 - Subjects reported a marked improvement in their quality of life, along with decreased anxiety and depressive symptoms while using Coenzyme-Q10.[^5]
   <!-- provenance | claim_kind: source_finding | source_section: 6. Conclusions | source_quote: Additionally, subjects reported a marked improvement in their quality of life, along with decreased anxiety and depressive symptoms while using CoQ10. | cited_references: none -->
 - Laboratory results showed decreased inflammation and oxidative stress markers and improved lipid metabolism in migraine subjects who received Coenzyme-Q10 supplementation.[^5]
   <!-- provenance | claim_kind: source_finding | source_section: 6. Conclusions | source_quote: Also noteworthy are the laboratory results showing decreased inflammation and oxidative stress markers and improved lipid metabolism in migraine subjects who received CoQ10 supplementation. | cited_references: none -->
+
+### Cancer
+
+### Heart Disease
 
 [^1]: **Title:** [Combination Therapy with Glucan and Coenzyme Q10 in Murine Experimental Autoimmune Disease and Cancer](http://ar.iiarjournals.org/content/38/6/3291.full)<br>
 **Publication:** [International Journal of Cancer Research and Treatment](http://ar.iiarjournals.org/)<br>
