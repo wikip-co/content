@@ -248,6 +248,57 @@ Isoquercetin improved motor functions in acute spinal cord injury.[^1]
 
 #### Huntington’s disease
 
+### Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD)
+
+- Quercetin shows preliminary evidence of improving liver function, lipid profiles, and inflammation in MASLD patients.[^11]
+  <!-- provenance | claim_kind: source_finding | source_section: ABSTRACT | source_quote: QE shows preliminary evidence of improving liver function, lipid profiles, and inflammation in MASLD patients. | cited_references: none -->
+- MASLD replaces the term nonalcoholic fatty liver disease (NAFLD) and is defined as the presence of hepatic steatosis with metabolic dysfunction in the absence of harmful alcohol consumption.[^11]
+  <!-- provenance | claim_kind: background_fact | source_section: 1. Introduction | source_quote: Metabolic dysfunction‐associated steatotic liver disease (MASLD) is a newly proposed term that replaces nonalcoholic fatty liver disease (NAFLD) and is defined through a modified Delphi process as the presence of hepatic steatosis with metabolic dysfunction in the absence of harmful alcohol consumption | cited_references: Tacke et al. (2022), Rinella et al. (2023), Jin et al. (2022) -->
+- MASLD encompasses a spectrum of liver pathologies associated with metabolic dysfunction, including hepatic steatosis, steatohepatitis, fibrosis, cirrhosis, and hepatocellular carcinoma.[^11]
+  <!-- provenance | claim_kind: background_fact | source_section: 1. Introduction | source_quote: It encompasses a spectrum of liver pathologies associated with metabolic dysfunction, including hepatic steatosis, steatohepatitis, fibrosis, cirrhosis, and hepatocellular carcinoma | cited_references: EASL, EASD, EASO (2024), Jin, Jin, et al. (2023) -->
+- The main text reports nine randomized controlled trials across seven articles involving 540 participants.[^11]
+  <!-- provenance | claim_kind: source_finding | source_section: 4.1. Principal Findings | source_quote: nine randomized controlled trials reported across seven articles involving 540 participants | cited_references: none -->
+
+#### Liver Function
+
+- In the pooled analysis, supplementation with Quercetin significantly reduced alanine aminotransferase (ALT), with a weighted mean difference (WMD) of −8.16 U/L (95% CI −11.29 to −5.03).[^11]
+  <!-- provenance | claim_kind: source_finding | source_section: 3.3.1. Impact on Liver Function | source_quote: ALT (WMD: −8.16; 95% CI: −11.29 to −5.03) | cited_references: none -->
+- Quercetin significantly reduced aspartate aminotransferase (AST) in the pooled analysis (WMD −6.91, 95% CI −12.53 to −1.28).[^11]
+  <!-- provenance | claim_kind: source_finding | source_section: 3.3.1. Impact on Liver Function | source_quote: AST (WMD: −6.91; 95% CI: −12.53 to −1.28) | cited_references: none -->
+- Quercetin significantly reduced gamma‐glutamyl transferase (GGT) in the pooled analysis (WMD −11.91, 95% CI −16.50 to −7.33).[^11]
+  <!-- provenance | claim_kind: source_finding | source_section: 3.3.1. Impact on Liver Function | source_quote: GGT (WMD: −11.91; 95% CI: −16.50 to −7.33) | cited_references: none -->
+- Quercetin significantly reduced direct bilirubin in the pooled analysis (WMD −0.78, 95% CI −1.23 to −0.33).[^11]
+  <!-- provenance | claim_kind: source_finding | source_section: 3.3.1. Impact on Liver Function | source_quote: DBil (WMD: −0.78; 95% CI: −1.23 to −0.33) | cited_references: none -->
+
+#### Lipid Profiles
+
+- Quercetin significantly reduced total cholesterol in the pooled analysis (WMD −0.69, 95% CI −1.09 to −0.28).[^11]
+  <!-- provenance | claim_kind: source_finding | source_section: 3.3.4. Impact on Metabolic Indicators | source_quote: Tche (WMD: −0.69; 95% CI: −1.09 to −0.28) | cited_references: none -->
+- Quercetin significantly reduced triglycerides in the pooled analysis (WMD −0.37 mmol/L, 95% CI −0.61 to −0.13).[^11]
+  <!-- provenance | claim_kind: source_finding | source_section: 3.3.4. Impact on Metabolic Indicators | source_quote: TG (WMD: −0.37; 95% CI: −0.61 to −0.13) | cited_references: none -->
+- Quercetin significantly reduced LDL cholesterol in the pooled analysis (WMD −0.70 mmol/L, 95% CI −1.03 to −0.37).[^11]
+  <!-- provenance | claim_kind: source_finding | source_section: 3.3.4. Impact on Metabolic Indicators | source_quote: LDL (WMD: −0.70; 95% CI: −1.03 to −0.37) | cited_references: none -->
+- Quercetin significantly increased HDL cholesterol in the pooled analysis (WMD 0.14 mmol/L, 95% CI 0.07 to 0.21).[^11]
+  <!-- provenance | claim_kind: source_finding | source_section: 3.3.4. Impact on Metabolic Indicators | source_quote: HDL (WMD: 0.14; 95% CI: 0.07 to 0.21) | cited_references: none -->
+
+#### Inflammatory Markers
+
+- Quercetin significantly reduced C‐reactive protein (CRP) in the pooled analysis (WMD −0.11 mg/L, 95% CI −0.16 to −0.06).[^11]
+  <!-- provenance | claim_kind: source_finding | source_section: 3.3.6. Impact on Inflammation | source_quote: CRP (WMD: −0.11; 95% CI: −0.16 to −0.06) | cited_references: Hosseinikia et al. (2020), Teslenko et al. (2024) -->
+- The effect of Quercetin on tumor necrosis factor‐α (TNF‐α) was not statistically significant (WMD −27.29, 95% CI −81.27 to 26.69).[^11]
+  <!-- provenance | claim_kind: source_finding | source_section: 3.3.6. Impact on Inflammation | source_quote: TNF‐α (WMD: −27.29; 95% CI: −81.27 to 26.69) | cited_references: Hosseinikia et al. (2020), Prysyazhnyuk and Voloshyn (2017) -->
+
+#### Study Limitations
+
+- According to GRADE, the certainty of evidence ranged from very low to moderate.[^11]
+  <!-- provenance | claim_kind: source_finding | source_section: ABSTRACT | source_quote: According to GRADE, the certainty of evidence ranged from very low to moderate. | cited_references: none -->
+- Substantial heterogeneity was observed in key hepatic enzyme outcomes, including ALT, AST, and GGT.[^11]
+  <!-- provenance | claim_kind: source_finding | source_section: 4.5. Limitations | source_quote: substantial heterogeneity was observed in several key hepatic enzyme outcomes (e.g., ALT, AST, and GGT; | cited_references: none -->
+- Co‐administration of Quercetin with ursodeoxycholic acid (UDCA) in one study could have inflated the pooled effects for ALT, AST, and CRP relative to Quercetin monotherapy.[^11]
+  <!-- provenance | claim_kind: source_finding | source_section: 4.5. Limitations | source_quote: Such co‐administration could have amplified reductions in liver enzymes and inflammatory markers, thereby inflating the pooled effects for ALT, AST, and CRP relative to QE monotherapy. | cited_references: Teslenko et al. (2024) -->
+- None of the studies assessed long‐term or structural outcomes, such as hepatic fibrosis, collagen deposition, or sustained redox homeostasis.[^11]
+  <!-- provenance | claim_kind: source_finding | source_section: 4.5. Limitations | source_quote: none of the studies assessed long‐term or structural outcomes, such as hepatic fibrosis, collagen deposition, or sustained redox homeostasis | cited_references: none -->
+
 ## Synergistic Effects
 
 ### Nicotinamide adenine dinucleotide (NAD+)
@@ -306,3 +357,13 @@ The NAD+ precursors Nicotinic acid and Nicotinamide, when administered with Quer
 **Abstract:** Quercetin, a naturally occurring flavonoid widely distributed in fruits, vegetables, and medicinal plants, has attracted considerable attention as a safe and affordable therapeutic candidate for the prevention and management of lifestyle and age-related diseases. Extensive evidence demonstrates that quercetin exerts potent antioxidant, anti-inflammatory, antiviral, chemoprotective, and immunomodulatory effects through modulation of multiple signalling pathways, including Nrf2, AMPK, SIRT1, NF-κB, Wnt/β-catenin, and p53. Clinical studies further suggest possible benefits in COPD, sarcoidosis, hyperuricemia, cardiovascular disease, and SARS-CoV-2 infection, although results remain heterogeneous. Poor aqueous solubility, extensive metabolism, and low oral bioavailability continue to limit clinical translation.<br>
 **Source URL:** [https://www.sciencedirect.com/science/article/abs/pii/S2950199726003496](https://www.sciencedirect.com/science/article/abs/pii/S2950199726003496)<br>
 **DOI:** [10.1016/j.prenap.2026.100836](https://doi.org/10.1016/j.prenap.2026.100836)
+
+[^11]: **Title:** [Effects of Quercetin on Metabolic Dysfunction‐Associated Steatotic Liver Disease: A Systematic Review and Meta‐Analysis](https://doi.org/10.1002/fsn3.71358)<br>
+**Publication:** [Food Science & Nutrition](https://pmc.ncbi.nlm.nih.gov/articles/PMC12703814/)<br>
+**Date:** 2025-12-15<br>
+**Study Type:** Systematic Review and Meta-Analysis<br>
+**Author(s):** Dachuan Jin, Shunqin Jin, Tao Zhou, Guoping Sheng, Peng Gao, Guangming Li<br>
+**Abstract:** This systematic review and meta‐analysis aimed to evaluate the effects of quercetin (QE) on liver function, lipid profiles, kidney function, anthropometric measures, hematological markers, and inflammatory markers in patients with metabolic dysfunction‐associated steatotic liver disease (MASLD). PubMed, Cochrane Library, Web of Science, and Embase were searched to January 26, 2025, for randomized controlled trials (RCTs). Additional gray literature sources, trial registries, and preprint platforms were screened. Weighted mean differences (WMDs) with 95% confidence intervals were calculated. Heterogeneity was assessed using the *I*² statistic, and meta‐regression analyses explored the influence of quercetin dose, baseline BMI, and age. Seven RCTs (540 patients) were included. Quercetin significantly reduced liver enzymes (ALT, AST, GGT), direct bilirubin, and C‐reactive protein. Lipid profiles improved with reductions in total cholesterol, LDL, and triglycerides, and an increase in HDL. No significant effects were observed on kidney function, BMI, body fat, hematological markers, or TNF‐α. Meta‐regressions suggested dosage, baseline BMI, and age may contribute to heterogeneity. According to GRADE, the certainty of evidence ranged from very low to moderate. QE shows preliminary evidence of improving liver function, lipid profiles, and inflammation in MASLD patients. However, given the small number of RCTs and the generally limited certainty of evidence, these findings should be interpreted with caution. Further large‐scale, high‐quality trials are warranted to confirm its therapeutic role. **PROSPERO Registration Code:** CRD42025639487<br>
+**Copy:** [archive](https://drive.proton.me/urls/A1K5V6R6H0#6mQCty8n0tYv)<br>
+**DOI:** [10.1002/fsn3.71358](https://doi.org/10.1002/fsn3.71358)<br>
+**Source URL:** [https://pmc.ncbi.nlm.nih.gov/articles/PMC12703814/](https://pmc.ncbi.nlm.nih.gov/articles/PMC12703814/)
