@@ -333,6 +333,6 @@ The NAD+ precursors Nicotinic acid and Nicotinamide, when administered with Resv
 **Study Type:** Review<br>
 **Author(s):** Mohammad Ashraful Islam, Al Amin, Md Abdul Aziz, Md Mahabubur Rahaman, Jakir Hossain, Jakir Ahmed Chowdhury, Mohammad Safiqul Islam<br>
 **Abstract:** Cancer is a significant global health challenge, affecting millions of people every year. Overall survival rates have improved over time, but some patients exhibit treatment resistance, prompting ongoing research to find suitable and effective sensitizers. Resveratrol, a natural polyphenolic compound, has demonstrated significant effects in inhibiting the growth and spread of cancer. However, the molecular mechanisms and applications of resveratrol remain unclear.<br>
-**Copy:** [archive](https://drive.proton.me/urls/1KAX4DJSZ4#gISPxCwZM1Ov)<br>
+**Copy:** [archive](https://drive.proton.me/urls/7XNZBNK7GR#PyIEY6MXsbjP)<br>
 **DOI:** [10.1002/hsr2.71995](https://doi.org/10.1002/hsr2.71995)<br>
 **Source URL:** [https://pmc.ncbi.nlm.nih.gov/articles/PMC12953729/](https://pmc.ncbi.nlm.nih.gov/articles/PMC12953729/)
