@@ -111,6 +111,36 @@ Grape juice can help lower lipid peroxidation (fat oxidation), interleukin-6 (IL
 
 The consumption of grape juice, together with physical exercise, may be able to promote beneficial metabolic changes even in the presence of a traditional High Fat Diet.[^9]
 
+### Anticancer
+
+- Resveratrol significantly contributes to the reduction of various human cancers, including those of the breast, cervix, thyroid, prostate, brain, skin, colon, bone, and ovarian cancers.[^19]
+  <!-- provenance | claim_kind: source_finding | source_section: Result | source_quote: Resveratrol significantly contributes to the reduction of various human cancers, including those of the breast, cervix, thyroid, prostate, brain, skin, colon, bone, and ovarian cancers. | cited_references: none -->
+- Resveratrol has been shown to influence cell cycle arrest, activate apoptosis, and suppress metastasis, all of which are achieved through various signaling pathways.[^19]
+  <!-- provenance | claim_kind: source_finding | source_section: Result | source_quote: Resveratrol has been shown to influence cell cycle arrest, activate apoptosis, and suppress metastasis, all of which are achieved through various signaling pathways. | cited_references: none -->
+- In U373 glioma cells, resveratrol caused cell death and growth inhibition.[^19]
+  <!-- provenance | claim_kind: source_finding | source_section: 4.1. Role of Resveratrol in Glioblastoma | source_quote: In U373 glioma cells, resveratrol caused cell death and growth inhibition. | cited_references: none -->
+- The use of a P38 or ERK1/2 inhibitor pretreatment decreased the level of autophagy in glioma cells treated with resveratrol, indicating that the P38 and ERK1/2 pathways positively regulate resveratrol-induced autophagy.[^19]
+  <!-- provenance | claim_kind: source_finding | source_section: 4.1. Role of Resveratrol in Glioblastoma | source_quote: Moreover, the use of a P38 or ERK1/2 inhibitor pretreatment decreased the level of autophagy in glioma cells treated with resveratrol, indicating that the P38 and ERK1/2 pathways positively regulate resveratrol‐induced autophagy. | cited_references: none -->
+- Resveratrol has shown anti-multiple myeloma effects, which are thought to be mediated by inhibiting proliferation, inducing autophagy, and promoting cell death in multiple myeloma cells through the suppression of AMPK and mTOR signaling.[^19]
+  <!-- provenance | claim_kind: source_finding | source_section: 4.2. Role of Resveratrol in Multiple Myeloma | source_quote: Resveratrol has shown anti‐multiple myeloma effects, which are thought to be mediated by inhibiting proliferation, inducing autophagy, and promoting cell death in multiple myeloma cells through the suppression of AMPK and mTOR signaling. | cited_references: none -->
+- Resveratrol increases the phosphorylation of AMPK (Thr172) and reduces the phosphorylation of mTOR (Ser2448) and its downstream components, 4EBP1 (Thr37/46) and p70S6K (Thr389), in multiple myeloma cells.[^19]
+  <!-- provenance | claim_kind: source_finding | source_section: 4.2. Role of Resveratrol in Multiple Myeloma | source_quote: Resveratrol increases the phosphorylation of AMPK (Thr172) and reduces the phosphorylation of mTOR (Ser2448) and its downstream components, 4EBP1 (Thr37/46) and p70S6K (Thr389), which shows reduced phosphorylation in multiple myeloma cells treated with resveratrol [[39](#hsr271995-bib-0039)]. | cited_references: none -->
+- By inhibiting the PI3K/AKT/mTOR signaling pathway, resveratrol slows the development of melanoma in an autophagy-dependent manner.[^19]
+  <!-- provenance | claim_kind: source_finding | source_section: 4.3. Role of Resveratrol in Melanoma | source_quote: By inhibiting the PI3K/AKT/mTOR signaling pathway, resveratrol slows the development of melanoma in an autophagy‐dependent manner. | cited_references: none -->
+- By blocking the mitogen-activated protein kinase kinase/ERK kinase pathway, resveratrol reduced proliferation, increased cellular differentiation, and improved melanin production in HT-144 melanoma cells.[^19]
+  <!-- provenance | claim_kind: source_finding | source_section: 4.3. Role of Resveratrol in Melanoma | source_quote: A study states that by blocking the mitogen‐activated protein kinase kinase/ERK kinase pathway, resveratrol reduced proliferation, increased cellular differentiation, and improved melanin production in HT‐144 melanoma cells [[45](#hsr271995-bib-0045)]. | cited_references: none -->
+- By blocking the activity of AKT and its downstream targets, resveratrol prevents cell growth, induces cell cycle termination, and promotes apoptosis in colorectal cancer.[^19]
+  <!-- provenance | claim_kind: source_finding | source_section: 4.4. Role of Resveratrol in Colorectal Cancer | source_quote: By blocking the activity of AKT and its downstream targets, resveratrol prevents cell growth, induces cell cycle termination, and promotes apoptosis (Figure [3](#hsr271995-fig-0003)) [[53](#hsr271995-bib-0053)]. | cited_references: none -->
+- Resveratrol pretreatment inhibits the growth of serum-starved PA-1 cells, which is triggered by insulin or serum.[^19]
+  <!-- provenance | claim_kind: source_finding | source_section: 4.5. Role of Resveratrol in Ovarian Cancer | source_quote: Resveratrol pretreatment inhibits the growth of serum‐starved PA‐1 cells, which is triggered by insulin or serum. | cited_references: none -->
+- Resveratrol pretreatment inhibits the significant activation of eEF1A2 that was induced by stimulation of PA-1 cells with insulin or serum.[^19]
+  <!-- provenance | claim_kind: source_finding | source_section: 4.5. Role of Resveratrol in Ovarian Cancer | source_quote: Resveratrol pretreatment inhibits the significant activation of eEF1A2 that was induced by stimulation of PA‐1 cells with insulin or serum. | cited_references: none -->
+
+### Antioxidant Activity
+
+- Dietary polyphenols, such as resveratrol and curcumin, have exhibited antioxidant and anti-inflammatory properties that can modulate the activation of NF-κB to mitigate the adverse effects of oxidative stress.[^19]
+  <!-- provenance | claim_kind: background_fact | source_section: 1. Introduction | source_quote: Dietary polyphenols, such as resveratrol and curcumin (diferuloylmethane, the main ingredient in turmeric), have exhibited antioxidant and anti‐inflammatory properties that can modulate the activation of NF‐κB to mitigate the adverse effects of oxidative stress [[5](#hsr271995-bib-0005)]. | cited_references: none -->
+
 ## Disease / Symptom Treatment
 
 ### Allergies
@@ -296,3 +326,13 @@ The NAD+ precursors Nicotinic acid and Nicotinamide, when administered with Resv
 **Study Type:** In Vitro Cell Study (PANC1 and SW1990 pancreatic cancer cell lines)<br>
 **Author(s):** Guotai Wang, Yuan Yuan, Yi Tang, Qingyong Ma, He Jiang<br>
 **Source:** [Nature](https://www.nature.com/articles/s41598-026-44216-x), [PDF](https://www.nature.com/articles/s41598-026-44216-x_reference.pdf)
+
+[^19]: **Title:** [An Updated Narrative Review on the Therapeutic Potential of Resveratrol in the Treatment of Cancer](https://doi.org/10.1002/hsr2.71995)<br>
+**Publication:** [Health Science Reports](https://pmc.ncbi.nlm.nih.gov/articles/PMC12953729/)<br>
+**Date:** 2026<br>
+**Study Type:** Review<br>
+**Author(s):** Mohammad Ashraful Islam, Al Amin, Md Abdul Aziz, Md Mahabubur Rahaman, Jakir Hossain, Jakir Ahmed Chowdhury, Mohammad Safiqul Islam<br>
+**Abstract:** Cancer is a significant global health challenge, affecting millions of people every year. Overall survival rates have improved over time, but some patients exhibit treatment resistance, prompting ongoing research to find suitable and effective sensitizers. Resveratrol, a natural polyphenolic compound, has demonstrated significant effects in inhibiting the growth and spread of cancer. However, the molecular mechanisms and applications of resveratrol remain unclear.<br>
+**Copy:** [archive](https://drive.proton.me/urls/1KAX4DJSZ4#gISPxCwZM1Ov)<br>
+**DOI:** [10.1002/hsr2.71995](https://doi.org/10.1002/hsr2.71995)<br>
+**Source URL:** [https://pmc.ncbi.nlm.nih.gov/articles/PMC12953729/](https://pmc.ncbi.nlm.nih.gov/articles/PMC12953729/)
