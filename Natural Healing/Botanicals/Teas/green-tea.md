@@ -223,13 +223,66 @@ Both EGCG and standardized green tea extract can increase CD206 expression, but 
 
 ### Female Hormone-Dependent Cancers
 
-This systematic review and meta-analysis evaluates the preclinical efficacy of green tea extracts, polyphenol-enriched formulations, and the most abundant purified flavonoid in female hormone-dependent cancers, assessing their therapeutic potential and informing future clinical investigations.[^12]
-<!-- provenance | claim_kind: section_summary | source_section: Introduction | source_quote: Towards this aim, this systematic review and meta-analysis evaluates the preclinical efficacy of green tea extracts, polyphenol-enriched formulations, and the most abundant purified flavonoid in female hormone-dependent cancers, assessing their therapeutic potential and informing future clinical investigations. | cited_references: none -->
+#### Pooled Rodent Outcomes
 
-#### Mechanisms
+- A pooled analysis of 20 preclinical studies in mouse and rat models of breast, ovarian, and uterine cancers found a significant reduction in tumor volume across green tea extract (GTE), green tea polyphenol-enriched products (GTP), and epigallocatechin gallate (EGCG) interventions (Hedge’s g = -2.332, 95% CI -3.067 to -1.596, p = 0.000 as reported).[^12]
+  <!-- provenance | claim_kind: source_finding | source_section: Discussion | source_quote: Our meta-analysis of 20 studies, which collectively investigated the effects of GTE, GTP, and EGCG on TV in rodent models of breast, ovarian, and uterine cancers, revealed a significant reduction in TV with these treatments (Hedge’s g = -2.332, 95% CI = -3.067 to -1.596, p = 0.000). | cited_references: none -->
+  <!-- provenance | claim_kind: source_finding | source_section: Abstract | source_quote: We evaluated the effects of green tea extract (GTE), green tea polyphenol-enriched product (GTP), and epigallocatechin gallate (EGCG) on tumor growth indices in mouse and rat models of breast, ovarian, and uterine cancers. | cited_references: none -->
+- In the pooled analysis of 16 preclinical rodent studies, green tea extract, green tea polyphenol-enriched products, and EGCG significantly reduced tumor weight (Hedge’s g = -2.105, 95% CI -2.746 to -1.463, p = 0.000 as reported).[^12]
+  <!-- provenance | claim_kind: source_finding | source_section: TW | source_quote: Sixteen studies using xenograft models or an induced tumor model were included to investigate the effect of GTE, GTP and EGCG on TW of three female hormone-dependent cancers | cited_references: none -->
+  <!-- provenance | claim_kind: source_finding | source_section: TW | source_quote: The pooled analysis was performed using a random-effect model, which showed significant inhibition of TW upon treatment of GTE, GTP and EGCG in all three cancer types (Hedge’s g = -2.105, 95% CI = -2.746 to -1.463, p = 0.000) | cited_references: none -->
+- In the combined subgroup of rodent breast and ovarian cancer models, green tea extract significantly reduced tumor volume (Hedge’s g = -1.766, 95% CI -3.104 to -0.429, p = 0.010).[^12]
+  <!-- provenance | claim_kind: source_finding | source_section: TV | source_quote: GTE significantly decreased the TV in breast and ovarian cancers (Hedge’s g = -1.766, 95% CI = -3.104 to -0.429, p = 0.010) | cited_references: none -->
 
-- Tea (Camellia sinensis), particularly green tea, is notable for its high polyphenol content, especially catechins like epigallocatechin gallate (EGCG), a major catechin constituent known for its antioxidant, anti-inflammatory, and anti-cancer properties.[^12]
-  <!-- provenance | claim_kind: background_fact | source_section: Introduction | source_quote: Tea (Camellia sinensis), particularly green tea, is notable for its high polyphenol content, especially catechins like epigallocatechin gallate (EGCG), a major catechin constituent ([4](#B4)) known for its antioxidant, anti-inflammatory, and anti-cancer properties ([5](#B5)). | cited_references: none -->
+#### Breast Cancer
+
+- In rodent breast cancer models, green tea extract significantly reduced tumor volume (Hedge’s g = -1.073, 95% CI -1.618 to -0.528, p = 0.000).[^12]
+  <!-- provenance | claim_kind: source_finding | source_section: TV | source_quote: GTE significantly decreased the TV, however, there was significant heterogeneity among studies (Hedge’s g = -1.073, 95% CI = -1.618 to -0.528, p = 0.000, I2 = 90.504%, Q = 52.654, p=0.000) | cited_references: none -->
+- In rodent breast cancer models, green tea polyphenol-enriched products significantly reduced tumor volume (Hedge’s g = -4.281, 95% CI -7.692 to -0.869, p = 0.014).[^12]
+  <!-- provenance | claim_kind: source_finding | source_section: TV | source_quote: GTP also significantly decreased the TV in breast cancer (Hedge’s g = -4.281, 95% CI = -7.692 to -0.869, p = 0.014) | cited_references: none -->
+- In rodent breast cancer models, EGCG had no statistically significant effect on tumor volume (Hedge’s g = -0.806, 95% CI -1.688 to 0.077, p = 0.074).[^12]
+  <!-- provenance | claim_kind: source_finding | source_section: TV | source_quote: EGCG did not have any significant effect (Hedge’s g = -0.806, 95% CI = -1.688 to 0.077, p = 0.074 | cited_references: none -->
+- In rodent breast cancer models, green tea extract significantly reduced tumor weight (Hedge’s g = -0.873, 95% CI -1.194 to -0.552, p = 0.000).[^12]
+  <!-- provenance | claim_kind: source_finding | source_section: TW | source_quote: In another subgroup, GTE significantly decreased the TW in breast cancer, analyzed under fixed effect model as there was less heterogeneity among studies (Hedge’s g = -0.873, 95% CI = -1.194 to -0.552, p = 0.000, I2 = 42.909%, Q = 14.013, p=0.081) | cited_references: none -->
+- In one 4T1 mammary tumor study in BALB/c mice, the group given a 0.5% green tea polyphenol-enriched product in drinking water had a mean tumor weight of 2.1 g, compared with 4.5 g in controls.[^12]
+  <!-- provenance | claim_kind: source_finding | source_section: Table 2. | source_quote: Female BALB/c mice, 6 – 7 week | 4T1 (HRG) | 0.5% | Preventive | Drinking water (GTP) | 30 days | 4.5 | 0.3 | 10 | 2.1 | 0.3 | 10 | cited_references: 14 -->
+- In rodent breast cancer models, EGCG significantly reduced tumor weight (Hedge’s g = -2.963, 95% CI -4.530 to -1.396, p = 0.000).[^12]
+  <!-- provenance | claim_kind: source_finding | source_section: TW | source_quote: EGCG significantly decreased TW in breast cancer (Hedge’s g = -2.963, 95% CI = -4.530 to -1.396, p = 0.000, I2 = 81.797%, Q = 27.467, p=0.000) | cited_references: none -->
+
+#### Ovarian Cancer
+
+- In rodent ovarian cancer models, EGCG significantly reduced tumor volume (Hedge’s g = -5.009, 95% CI -7.251 to -2.766, p = 0.000).[^12]
+  <!-- provenance | claim_kind: source_finding | source_section: TV | source_quote: EGCG significantly decreased the TV in ovarian cancer (Hedge’s g = -5.009, 95% CI = -7.251 to -2.766, p = 0.000, I2 = 82.611%, Q = 23.003, p=0.000) | cited_references: none -->
+- In rodent ovarian cancer models, EGCG significantly reduced tumor weight (Hedge’s g = -4.703, 95% CI -7.275 to -2.132, p = 0.000).[^12]
+  <!-- provenance | claim_kind: source_finding | source_section: TW | source_quote: ovarian cancer (Hedge’s g = -4.703, 95% CI = -7.275 to -2.132, p = 0.000, I2 = 89.598%, Q = 38.453, p=0.000) | cited_references: none -->
+
+#### Uterine Cancer
+
+- In the rodent uterine cancer subgroup, EGCG had no statistically significant effect on tumor volume (Hedge’s g = -0.959, 95% CI -2.658 to 0.740, p = 0.269).[^12]
+  <!-- provenance | claim_kind: source_finding | source_section: Table 3. | source_quote: Control vs. EGCG | Uterine Cancer | 13.221 | 84.873 | 0.001 | Random | -0.959 | -2.658 | 0.740 | 0.269 | Non-significant | cited_references: none -->
+- In the rodent uterine cancer subgroup, EGCG significantly reduced tumor weight (Hedge’s g = -3.742, 95% CI -6.673 to -0.811, p = 0.012).[^12]
+  <!-- provenance | claim_kind: source_finding | source_section: TW | source_quote: and uterine cancer (Hedge’s g = -3.742, 95% CI = -6.673 to -0.811, p = 0.012, I2 = 88.743%, Q = 17.767, p=0.000) | cited_references: none -->
+
+#### Dose and Administration
+
+- The rodent studies administered the green tea products via drinking water, infusion, oral gavage, or subcutaneous, intraperitoneal, intratumoral, or intravenous injection.[^12]
+  <!-- provenance | claim_kind: source_finding | source_section: Study design and parameters measured | source_quote: GTE, GTP and EGCG were administered through different modes of delivery (drinking water, subcutaneous injection, intraperitoneal injection, intratumoral injection, intravenous injection, and infusion or oral gavage) | cited_references: none -->
+- In one SKOV3 ovarian tumor study in BALB/c nude mice, mean tumor volume was 909.787 mm³ in controls and 701.59, 526.51, and 324.62 mm³ in groups given 10, 30, and 50 mg/kg of EGCG, respectively.[^12]
+  <!-- provenance | claim_kind: source_finding | source_section: Table 1. | source_quote: Female BALB/c nude mice, 4 – 5 weeks | SKOV3 | 10mg/kg | Therapeutic | NG (EGCG) | 21 days | 909.787 | 59.936 | 7 | 701.59 | 72.554 | 7 | cited_references: 28 -->
+  <!-- provenance | claim_kind: source_finding | source_section: Table 1. | source_quote: Female BALB/c nude mice, 4 – 5 weeks | SKOV3 | 30mg/kg | Therapeutic | NG (EGCG) | 21 days | 909.787 | 59.936 | 7 | 526.51 | 42.58 | 7 | cited_references: 28 -->
+  <!-- provenance | claim_kind: source_finding | source_section: Table 1. | source_quote: Female BALB/c nude mice, 4 – 5 weeks | SKOV3 | 50mg/kg | Therapeutic | NG (EGCG) | 21 days | 909.787 | 59.936 | 7 | 324.62 | 23.65 | 7 | cited_references: 28 -->
+
+#### Heterogeneity and Safety
+
+- Heterogeneity across the pooled rodent studies was high for both tumor volume (I² = 89.704%) and tumor weight (I² = 84.124%).[^12]
+  <!-- provenance | claim_kind: source_finding | source_section: TV | source_quote: the heterogeneity among studies was significant (p=0.000, I2 = 89.704%, Q = 262.234). | cited_references: none -->
+  <!-- provenance | claim_kind: source_finding | source_section: TW | source_quote: The heterogeneity among studies was relatively high (p=0.000, I2 = 84.124%, Q = 151.169). | cited_references: none -->
+- Differences in rodent models, delivery routes, dosing regimens, or methods of tumor induction may have contributed to the heterogeneity.[^12]
+  <!-- provenance | claim_kind: source_finding | source_section: Discussion | source_quote: This heterogeneity could arise from differences in animal models, modes of delivery (oral, intravenous, etc.), dosing regimens, or variations in tumor induction methods. | cited_references: none -->
+- The included rodent studies did not consistently report adverse effects after administration of green tea extract, green tea polyphenol-enriched products, or EGCG.[^12]
+  <!-- provenance | claim_kind: source_finding | source_section: Adverse effects | source_quote: No included studies consistently reported adverse effects following GTE, GTP, or EGCG administration. | cited_references: none -->
+- None of the included rodent studies systematically assessed liver function parameters.[^12]
+  <!-- provenance | claim_kind: source_finding | source_section: Discussion | source_quote: In particular, no included studies in this meta-analysis, which focused on xenograft and PDX models of hormone-dependent cancers, systematically assessed liver function parameters. | cited_references: none -->
 
 [^1]: **Title:** [Epigallocatechin-3-gallate remodels apolipoprotein A-I amyloid fibrils into soluble oligomers in the presence of heparin](http://dx.doi.org/10.1074/jbc.RA118.002038)<br>
 **Publication:** [Journal of Biological Chemistry](https://www.jbc.org/)<br>
