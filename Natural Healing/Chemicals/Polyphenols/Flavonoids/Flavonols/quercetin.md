@@ -248,6 +248,13 @@ Isoquercetin improved motor functions in acute spinal cord injury.[^1]
 
 #### Huntington’s disease
 
+### Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD)
+
+### Liver Function
+
+- Quercetin shows preliminary evidence of improving liver function, lipid profiles, and inflammation in MASLD patients.[^11]
+  <!-- provenance | claim_kind: source_finding | source_section: ABSTRACT | source_quote: QE shows preliminary evidence of improving liver function, lipid profiles, and inflammation in MASLD patients. | cited_references: none -->
+
 ## Synergistic Effects
 
 ### Nicotinamide adenine dinucleotide (NAD+)
@@ -306,3 +313,13 @@ The NAD+ precursors Nicotinic acid and Nicotinamide, when administered with Quer
 **Abstract:** Quercetin, a naturally occurring flavonoid widely distributed in fruits, vegetables, and medicinal plants, has attracted considerable attention as a safe and affordable therapeutic candidate for the prevention and management of lifestyle and age-related diseases. Extensive evidence demonstrates that quercetin exerts potent antioxidant, anti-inflammatory, antiviral, chemoprotective, and immunomodulatory effects through modulation of multiple signalling pathways, including Nrf2, AMPK, SIRT1, NF-κB, Wnt/β-catenin, and p53. Clinical studies further suggest possible benefits in COPD, sarcoidosis, hyperuricemia, cardiovascular disease, and SARS-CoV-2 infection, although results remain heterogeneous. Poor aqueous solubility, extensive metabolism, and low oral bioavailability continue to limit clinical translation.<br>
 **Source URL:** [https://www.sciencedirect.com/science/article/abs/pii/S2950199726003496](https://www.sciencedirect.com/science/article/abs/pii/S2950199726003496)<br>
 **DOI:** [10.1016/j.prenap.2026.100836](https://doi.org/10.1016/j.prenap.2026.100836)
+
+[^11]: **Title:** [Effects of Quercetin on Metabolic Dysfunction‐Associated Steatotic Liver Disease: A Systematic Review and Meta‐Analysis](https://doi.org/10.1002/fsn3.71358)<br>
+**Publication:** [Food Science & Nutrition](https://pmc.ncbi.nlm.nih.gov/articles/PMC12703814/)<br>
+**Date:** 2025<br>
+**Study Type:** Meta Analysis<br>
+**Author(s):** Dachuan Jin, Shunqin Jin, Tao Zhou, Guoping Sheng, Peng Gao, Guangming Li<br>
+**Abstract:** This systematic review and meta‐analysis aimed to evaluate the effects of quercetin (QE) on liver function, lipid profiles, kidney function, anthropometric measures, hematological markers, and inflammatory markers in patients with metabolic dysfunction‐associated steatotic liver disease (MASLD). PubMed, Cochrane Library, Web of Science, and Embase were searched to January 26, 2025, for randomized controlled trials (RCTs). Additional gray literature sources, trial registries, and preprint platforms were screened. Weighted mean differences (WMDs) with 95% confidence intervals were calculated. Heterogeneity was assessed using the *I*<br>
+**Copy:** [archive](https://drive.proton.me/urls/KW5NB2PACG#nzxu9ei3djWH)<br>
+**DOI:** [10.1002/fsn3.71358](https://doi.org/10.1002/fsn3.71358)<br>
+**Source URL:** [https://pmc.ncbi.nlm.nih.gov/articles/PMC12703814/](https://pmc.ncbi.nlm.nih.gov/articles/PMC12703814/)
