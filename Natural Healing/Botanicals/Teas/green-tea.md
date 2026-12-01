@@ -221,6 +221,16 @@ Green Tea with EGCG (Active Compound) Enhances the Expression of M2 phenotypes.[
 
 Both EGCG and standardized green tea extract can increase CD206 expression, but standardized green tea extract outperforms EGCG.[^9]
 
+### Female Hormone-Dependent Cancers
+
+This systematic review and meta-analysis evaluates the preclinical efficacy of green tea extracts, polyphenol-enriched formulations, and the most abundant purified flavonoid in female hormone-dependent cancers, assessing their therapeutic potential and informing future clinical investigations.[^12]
+<!-- provenance | claim_kind: section_summary | source_section: Introduction | source_quote: Towards this aim, this systematic review and meta-analysis evaluates the preclinical efficacy of green tea extracts, polyphenol-enriched formulations, and the most abundant purified flavonoid in female hormone-dependent cancers, assessing their therapeutic potential and informing future clinical investigations. | cited_references: none -->
+
+#### Mechanisms
+
+- Tea (Camellia sinensis), particularly green tea, is notable for its high polyphenol content, especially catechins like epigallocatechin gallate (EGCG), a major catechin constituent known for its antioxidant, anti-inflammatory, and anti-cancer properties.[^12]
+  <!-- provenance | claim_kind: background_fact | source_section: Introduction | source_quote: Tea (Camellia sinensis), particularly green tea, is notable for its high polyphenol content, especially catechins like epigallocatechin gallate (EGCG), a major catechin constituent ([4](#B4)) known for its antioxidant, anti-inflammatory, and anti-cancer properties ([5](#B5)). | cited_references: none -->
+
 [^1]: **Title:** [Epigallocatechin-3-gallate remodels apolipoprotein A-I amyloid fibrils into soluble oligomers in the presence of heparin](http://dx.doi.org/10.1074/jbc.RA118.002038)<br>
 **Publication:** [Journal of Biological Chemistry](https://www.jbc.org/)<br>
 **Date:** May 31, 2018<br>
@@ -315,3 +325,13 @@ Both EGCG and standardized green tea extract can increase CD206 expression, but 
 **Study Type:** Systematic Review<br>
 **Author(s):** Elisha Rosalyn Rosdah, Eka Febri Zulissetiana, Irfannuddin Irfannuddin<br>
 **Institutions:** Universitas Sriwijaya, Palembang, Indonesia; Universitas Indo Global Mandiri, Palembang, Indonesia
+
+[^12]: **Title:** [A systematic review and meta-analysis of the effects of green tea extracts and polyphenols in female hormone-dependent cancers for benefit-risk evaluation](https://doi.org/10.3389/fonc.2025.1579470)<br>
+**Publication:** [Frontiers in Oncology](https://pmc.ncbi.nlm.nih.gov/articles/PMC12497591/)<br>
+**Date:** 2025<br>
+**Study Type:** Meta Analysis<br>
+**Author(s):** Jin-jing He, Yan-fang Zhang, Ze-huang He, Lei Zheng<br>
+**Abstract:** Female hormone-dependent cancers rely on estrogen for growth and include breast, uterine and ovarian cancers. Although preclinical studies indicate that green tea extracts and polyphenols derived from green tea exhibit anti-tumor effects without mimicking estrogen like phytoestrogens, clinical evidence remains scarce. To explore the potential of green tea products in inhibiting these cancers, we conducted a meta-analysis of preclinical data. We evaluated the effects of green tea extract (GTE), green tea polyphenol-enriched product (GTP), and epigallocatechin gallate (EGCG) on tumor growth indices in mouse and rat models of breast, ovarian, and uterine cancers. A comprehensive search of PubMed, Web of Science, and Google Scholar (1998–2024) identified 20 studies for inclusion. Pooled analysis showed significant reductions in tumor volume (Hedge’s g = -2.332, 95% CI = -3.067 to -1.596, p = 0.000) and tumor weight (Hedge’s g = -2.105, 95% CI = -2.746 to -1.463, p = 0.000). Subgroup analysis revealed that GTE and EGCG reduced breast and ovarian tumors, while EGCG had no significant impact on uterine cancer. Significant heterogeneity was observed across studies. No consistent adverse effects were reported in the included studies, though liver function parameters were not assessed. These findings highlight the necessity for targeted clinical trials to assess the distinct benefits of each tea-based product for various cancer types.<br>
+**Copy:** [archive](https://drive.proton.me/urls/9YYD3ZJXH4#y0dk8vN8nJ2f)<br>
+**DOI:** [10.3389/fonc.2025.1579470](https://doi.org/10.3389/fonc.2025.1579470)<br>
+**Source URL:** [https://pmc.ncbi.nlm.nih.gov/articles/PMC12497591/](https://pmc.ncbi.nlm.nih.gov/articles/PMC12497591/)
