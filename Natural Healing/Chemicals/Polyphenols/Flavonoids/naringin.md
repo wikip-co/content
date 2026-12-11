@@ -26,7 +26,11 @@ tags:
 - Lung Cancer
 - Heart Disease
 - Cardiovascular Disease
+- Wound Healing
+- Chronic Wounds
+- Gold Nanoclusters
 ---
+
 **Naringin**
 
 ## Healing Properties
@@ -36,12 +40,15 @@ tags:
 Naringin exhibits strong antioxidant potential.
 
 ### Antibacterial
+- In animal models, in the chronic wound environment, the incorporation of gold nano-cluster (AuNCs) effectively inhibits bacterial growth.[^7]
 
 ### Anti-Inflammatory
+- In animal models, in the chronic wound environment, the boronate ester bonds within the hydrogel scavenge ROS and release naringin (Ng), thereby modulating immune responses.[^7]
 
 ### Angiogenic
 
 Naringin exhibited pro-angiogenesis activity on the restoration of blood vessel loss.[^4]
+- In vitro and in vivo studies confirm that the naringin-loaded hydrogel promotes neovascularization, ultimately accelerating chronic wound healing.[^7]
 
 ### Heart Health
 
@@ -69,6 +76,11 @@ Naringin protects against acrolein-induced pulmonary injuries.[^1]
 ### Metabolism
 
 A double-blinded, randomized, placebo-controlled clinical trial, involving 10 subjects per treatment group, showed that naringin is able to synergistically increase metabolic rate, without enhancing blood pressure and heart rates.[^5]
+
+### Wound Healing
+
+- In this study, researchers designed a multifunctional dynamic click-chemistry-crosslinked polysaccharide hydrogel through thiol-Michael addition between 4-arm-PBA-PEG-SH/naringin microspheres and succinimidyl-grafted hyaluronic acid.[^7]
+- In vitro and in vivo studies confirm that the naringin-loaded hydrogel significantly inhibits bacterial infection, reduces inflammation, and promotes neovascularization, ultimately accelerating chronic wound healing.[^7]
 
 ## Disease / Symptom Treatment
 
@@ -109,3 +121,10 @@ b Department of Food and Biotechnology, Korea University, Sejong 30019, South Ko
 [Archive Link](https://ipfs.io/ipfs/) -->
 
 <!-- <img src="https://res.cloudinary.com/alchemist-cookbook/image/upload/w_200,f_auto/healing-items/acemannan.jpg" style="border-radius: 5px; border-width: 1px; border-color: #c9c9c9; border-style: solid;   display: block; margin-left: auto; margin-right: auto;"> -->
+
+[^7]: **Title:** [Multifunctional Hyaluronic acid-Based Hydrogel Loaded with Naringin and Gold Nanoclusters for Enhanced Chronic Wound Healing](https://doi.org/10.3389/fcell.2026.2037628)<br>
+**Publication:** Frontiers in Cell and Developmental Biology<br>
+**Date:** 2026/12/07<br>
+**Study Type:** Animal Study: In Vivo<br>
+**Author(s):** Zheng, Yuyu, Cao, Xuemei, Wang, Jingying, He, Yuanmin, Xiong, Xia<br>
+**Institution(s):** Department of Dermatology, Qionglai City Medical Center Hospital, Qionglai, China, The Affiliated Hospital of Southwest Medical University, Luzhou, China
