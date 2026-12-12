@@ -2,7 +2,9 @@
 title: Probiotics
 tags:
 - Antioxidant
+- Acne
 ---
+
 **Probiotics (and Prebiotics)**
 
 The gut can be thought of as a machine for internal fermentation whereby digestion is accomplished via the the endogenous microbiome.[^1]
@@ -92,6 +94,17 @@ LGG ameliorates alcohol-induced liver injury by improving intestinal integrity.
 
 Potential therapeutic strategy for prevention or treatment of osteoporosis.
 
+## Disease / Symptom Treatment
+
+### Acne
+
+- After the 4-week intervention, slight differences were observed in the number of inflammatory or noninflammatory lesions between the probiotics and control groups.[^3]
+- After the 12-week intervention, probiotics significantly alleviated disease severity grading (standard mean difference −1.38, 95% confidence interval −2.69 to −0.08).[^3]
+- After the 12-week intervention, probiotics decreased the total number of lesions (mean difference −10.4, 95% CI −16.2 to −4.51), the number of inflammatory lesions and the number of noninflammatory lesions.[^3]
+- After the 12-week intervention, probiotics improved skin hydration and sebum content compared with control.[^3]
+- No major adverse effects of probiotics were reported.[^3]
+- Probiotics may exert therapeutic effects in patients with acne.[^3]
+
 [^1]: 
 **Title:** [Fermentation Technology as a Driver of Human Brain Expansion](https://doi.org/10.20944/preprints202010.0135.v1)<br>
 **Publication:** [Preprints](https://www.preprints.org/)<br>
@@ -103,3 +116,9 @@ Potential therapeutic strategy for prevention or treatment of osteoporosis.
 **Publication:** [SAGE - Therapeutic Advances in Chronic Disease](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6610433/#)<br>
 **Date:** July 2019<br>
 [Archive Link](https://ipfs.io/ipfs/QmXYhFaKGjnz1kZGvPjSXaA8U8FUwcnu4NP6gnJyHMR8pd)
+
+[^3]: **Title:** [Efficacy of oral probiotics in patients with acne: a systematic review and meta-analysis of randomized trials](https://doi.org/10.1093/ced/llaf388)<br>
+**Publication:** Clinical and Experimental Dermatology<br>
+**Date:** 2025/12/23<br>
+**Study Type:** Systematic Review and Meta-Analysis<br>
+**Author(s):** Lin, Ho-Wei, Tam, Ka-Wai, Huang, Yu-Chen
