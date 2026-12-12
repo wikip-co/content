@@ -12,7 +12,11 @@ tags:
 - Antioxidant
 - Photoprotective
 - UV Skin Protection
+- Diabetes
+- Dyslipidemia
+- Lipid Profile
 ---
+
 **Vitamin E** (vitamin-e) refers to a group of eight fat soluble organic compounds that include four tocopherols (alpha, beta, delta, gamma) and four tocotrienols (alpha, beta, delta, gamma).
 
 ## Healing Properties
@@ -67,6 +71,16 @@ Vitamin E Reduces inflammation.
 
 A lower concentration of several biomarkers of inflammation in the liver have been observed in mice.[^2]
 
+### Lipid Profile in Diabetes
+
+- The pooled analysis of 28 RCTs found that overall vitamin E administration in diabetic patients significantly reduced total cholesterol (TC) (WMD: − 5.20 mg/dL, 95% CI: [− 7.60, − 2.80], p < 0.001) and low-density lipoprotein cholesterol (LDL-C) (WMD: − 4.21 mg/dL, 95% CI: [− 7.32, − 1.09], p = 0.008).[^11]
+- No significant change was observed in triglyceride (TG) (WMD: − 6.19 mg/dL, 95% CI: [− 13.13, 0.75], p = 0.081) and high-density lipoprotein cholesterol (HDL-C) serum levels (WMD: 0.57 mg/dL, 95% CI: [− 0.11, 1.24], p = 0.99) with vitamin E administration in diabetic patients.[^11]
+- Subgroup analysis showed that vitamin E reduced TG with longer durations, lowered TC and LDL-C in participants with high baseline levels, higher doses, or longer interventions, and increased HDL-C only in studies lasting over 8 weeks.[^11]
+- Supplementation with more than 400 IU/day of vitamin E led to a significant decrease in TC levels (WMD: − 7.67 mg/dL, 95% CI: − 10.74 to − 4.60, p < 0.001).[^11]
+- In patients with T1DM, vitamin E supplementation significantly reduced LDL-C levels (WMD: − 8.86 mg/dL, 95% CI: − 14.17 to − 3.55, *p* = 0.001).[^11]
+- Non-linear dose-response analysis revealed a statistically significant inverse association between vitamin E dose and TC levels (coefficient = − 18.54, *p* = 0.008), suggesting that higher doses of vitamin E may reduce TC.[^11]
+- Vitamin E administration may improve lipid profiles in diabetic patients, with significant reductions in TC and LDL-C, while effects on TG and HDL-C were not statistically significant but showed potential clinical relevance.[^11]
+
 ## Disease / Symptom Treatment
 
 ### Colon Cancer
@@ -116,3 +130,9 @@ Vitamin E can not only work as an anti-oxidant but also as a pro-oxidant.[^2]
 [^10]: **Title:** []()<br>
 **Publication:** []()<br>
 **Archive:** [archive]()
+
+[^11]: **Title:** [Effects of vitamin E administration on serum lipid profile in diabetic patients: a grade-assessed systematic review and dose–response meta-analysis of RCTs](https://doi.org/10.1186/s13098-025-01833-2)<br>
+**Publication:** Diabetology & Metabolic Syndrome<br>
+**Date:** 2025-07-18<br>
+**Study Type:** Systematic Review and Meta-Analysis<br>
+**Author(s):** Karimi, Mehdi, Karimi, Mohammad Amin, Fayedeh, Farzad, Ziyafati Kafi, Fatemeh, Kazemi, Kimia, Jahangiri, Sharareh, Asbaghi, Omid
