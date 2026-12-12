@@ -20,7 +20,9 @@ tags:
 - Oral Health
 - Skin Health
 - Wound Healing
+- Periodontitis
 ---
+
 **Aloe** is a succulent plant cultivated throughout the world.
 
 ## Healing Properties
@@ -170,6 +172,18 @@ Aloe vera extracts hold great potential for the treatment of inflammatory diseas
 
 The sterols present in Aloe Vera extracts are able to reduce edema inflammation by up to 37%.[^3]
 
+### Periodontitis
+
+- For Aloe vera, significant adjunctive effects were observed primarily at intermediate time points.[^11]
+- At three months, the pooled PPD analysis showed a significant additional reduction in favor of the Aloe vera group, with homogeneous findings (p < 0.05).[^11]
+- For Aloe vera, the effect size decreased and lost statistical significance at six months (p < 0.05), with heterogeneity detected.[^11]
+- BOP exhibited a marked, statistically significant (p < 0.05) reduction in the Aloe vera group at both three and six months, although heterogeneity was substantial, reflecting variability in effect magnitude.[^11]
+- PI analyses showed statistically significant (p < 0.05) reductions favoring adjunctive Aloe vera at both follow-up points, with heterogeneity at three months and homogeneity at six months.[^11]
+- Aloe vera showed moderate certainty evidence for CAL gain at both 3 and 6 months, with relatively large effect sizes.[^11]
+- Aloe vera demonstrated moderate certainty at 3 months, but certainty declined to low at 6 months due to inconsistent findings across studies.[^11]
+- Aloe vera demonstrated moderate certainty evidence for marked reductions in BOP at both 3 and 6 months, with very large effect sizes.[^11]
+- Overall, the meta-analyses indicate that several natural compounds, particularly curcumin, resveratrol, omega-3, and Aloe vera, provide short-term adjunctive benefits for SRP, reflected primarily in greater PPD reduction and improved inflammatory markers.[^11]
+
 [^1]: **Title:** [Is Incorporation of Aloe Vera Encapsulated By Chitosan Nano-Spheres To Compomer A Valid Antibacterial Approach? An In-Vitro Study](https://www.iosrjournals.org/iosr-jdms/papers/Vol17-issue6/Version-9/D1706091626.pdf)<br>
 **Publication:** [IOSR Journal of Dental and Medical Sciences](https://www.iosrjournals.org/iosr-jdms.html)<br>
 **Date:** June 2018<br>
@@ -249,3 +263,9 @@ The sterols present in Aloe Vera extracts are able to reduce edema inflammation 
 **Author(s):** <br>
 **Institutions:** <br>
 **Copy:** [archive](https://ipfs.io/ipfs/), [archive-mirror](https://cloudflare-ipfs.com/ipfs/)
+
+[^11]: **Title:** [Do Adjunctive Therapies with Natural Products Improve Periodontal Clinical Parameters After Non-Surgical Treatment? A Systematic Review and Meta-Analysis](https://doi.org/10.3390/ijms27052394)<br>
+**Publication:** International Journal of Molecular Sciences<br>
+**Date:** 2026-03-04<br>
+**Study Type:** Systematic Review and Meta-Analysis<br>
+**Author(s):** Rafael Scaf de Molon, Joao Victor Soares Rodrigues, Erica Dorigatti de Avila, Davi da Silva Barbirato, Joao Pedro Franco Moura, Gabriele Vanzela Monteiro, Marcos Vinicius Alves, Leticia Helena Theodoro, Rolando Vernal, Wim Teughels
