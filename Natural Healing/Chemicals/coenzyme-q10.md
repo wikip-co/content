@@ -10,7 +10,10 @@ tags:
 - Collagen Protection
 - UV Protection
 - Lead Poisoning
+- Fertility
+- Male Infertility
 ---
+
 **Coenzyme-Q10**
 
 ## Healing Properties
@@ -44,6 +47,14 @@ Strong Antiinflammatory effects.[^1]
   - MMPs (Matrix Metalloproteinases) are enzymes activated by UV exposure or inflammation. MMPs contribute to the breakdown of collagen while inhibiting new collagen formation.[^3]
 
 ### Heart Health
+
+### Male Fertility
+
+- CoQ10 supplementation significantly improved sperm concentration (mean differences [MD]: 10.22×10⁶/mL [3.51-16.93], p=0.003), seminal volume (MD: 0.17 mL [0.03-0.31], p=0.02), total sperm motility (MD: 4.95% [1.15-8.75], p=0.01), and seminal CoQ10 levels (MD: 37.04 ng/ml [31.24-42.84], p<0.001).[^6]
+- CoQ10 supplementation significantly increased clinical pregnancy odds (odds ratio: 6.02 [1.97-18.41], p=0.002) compared to control.[^6]
+- Subgroup analysis showed that CoQ10 treatment duration >3 months significantly improved sperm morphology (p<0.05).[^6]
+- In a comparison between a single administration of CoQ10 at a dose of 400 mg/day and 200 mg/day, the results revealed that a dose of CoQ10 400 mg/day provides better outcomes than 200 mg/day.[^6]
+- CoQ10 therapy in infertile men with IMI is generally safe, whether used alone or in combination with other antioxidants.[^6]
 
 ## Disease / Symptom Treatment
 
@@ -84,3 +95,10 @@ Strong Antiinflammatory effects.[^1]
 **Author(s):** <br>
 **Institutions:** <br>
 **Copy:** [archive](https://ipfs.io/ipfs/), [archive-mirror](https://cloudflare-ipfs.com/ipfs/)
+
+[^6]: **Title:** [Efficacy and Safety of Coenzyme Q10 in Idiopathic Male Infertility: A Systematic Review and Meta-Analysis of Randomized Trials](https://doi.org/10.5534/wjmh.250159)<br>
+**Publication:** World J Mens Health<br>
+**Date:** 2026-10<br>
+**Study Type:** Systematic Review and Meta-Analysis<br>
+**Author(s):** Syarif Bakri, Ramadan Saleh, Selahittin Cayan, Ponco Birowo, Widi Atmoko, Ahmad Taufik Fadillah Zainal, Moh Anfasa Giffari Makkaraka, Ashok Agarwal<br>
+**Institution(s):** Division of Urology, Department of Surgery, Faculty of Medicine, Hasanuddin University, Makassar, Indonesia, Global Andrology Forum, Global Andrology Foundation, Moreland Hills, OH, USA, Department of Dermatology, Venereology, & Andrology, Faculty of Medicine, Sohag University, Sohag, Egypt, Ajyal IVF Center, Ajyal Hospital, Sohag, Egypt, Department of Urology, University of Mersin School of Medicine, Mersin, Turkey
