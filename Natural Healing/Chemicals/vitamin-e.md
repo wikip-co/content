@@ -12,7 +12,11 @@ tags:
 - Antioxidant
 - Photoprotective
 - UV Skin Protection
+- Diabetic Neuropathy
+- Neuroprotection
+- Nerve Conduction
 ---
+
 **Vitamin E** (vitamin-e) refers to a group of eight fat soluble organic compounds that include four tocopherols (alpha, beta, delta, gamma) and four tocotrienols (alpha, beta, delta, gamma).
 
 ## Healing Properties
@@ -80,6 +84,13 @@ Vitamin E induces cell death in lung cancer cells by interrupting sphingolipid s
 
 Vitamin E induces cell death in human prostate cancer cells by interrupting sphingolipid synthesis.[^1]
 
+### Diabetic Peripheral Neuropathy
+
+- Tocotrienol-rich vitamin E increased sural sensory nerve-conduction velocity (NCV) by 1.77 m s⁻¹ (0.80–2.74) and median sensory NCV by 1.53 m s⁻¹ (0.44–2.63); tibial motor NCV rose 1.47 m s⁻¹ (0.36–2.58) versus placebo.[^11]
+- Nerve-action-potential amplitudes and glycated hemoglobin A1c (HbA₁c) were unchanged with vitamin E supplementation (MD − 0.06%, − 0.18–0.06).[^11]
+- Vitamin E yielded selective NCV gains without amplitude change, suggesting preservation or remyelination of sensory fibers rather than axonal regeneration.[^11]
+- The absence of glycemic effects indicates neuroprotection independent of glucose control, positioning vitamin E as a potential adjunct—not substitute—to antidiabetic therapy.[^11]
+
 ## Adverse Reactions
 
 Vitamin E can not only work as an anti-oxidant but also as a pro-oxidant.[^2]
@@ -89,6 +100,8 @@ Vitamin E can not only work as an anti-oxidant but also as a pro-oxidant.[^2]
 - Taking supplements with high doses of vitamin E is not recommended.[^2]
 
 [^7]
+
+- Adverse-event rates with vitamin E were similar between groups.[^11]
 
 [^1]: **Study Type:**  Human Study: In Vitro<br>**Title:** γ-Tocopherol or combinations of vitamin E forms induce cell death in human prostate cancer cells by interrupting sphingolipid synthesis<br>**Author(s):** Qing Jiang, Jeffrey Wong, Henrik Fyrst, Julie D. Saba, Bruce N. Ames<br>**Publication:** <i>National Academy of Sciences: Proceedings of the National Academy of Sciences of the United States of America</i><br>**Date:** 2004 Dec 21<br>**Abstract:** <i>γ-Tocopherol (γT), the predominant form of vitamin E in diets, but not α-tocopherol, the major vitamin E form in tissues and supplements, inhibits proliferation of prostate cancer cells (LNCaP and PC-3) and lung cancer cells (A549). In contrast, at similar concentrations, γT has no effect on normal prostate epithelial cells. Combinations of some vitamin E forms, such as γT and δ-tocopherol, exhibit additive or synergistic inhibitory effects. In this study, γT or its combination with δ-tocopherol induced apoptosis in androgen-sensitive prostate LNCaP, but not in androgen-resistant PC-3 cells, by the induction of cytochrome c release, activation of caspase 9 and caspase 3, cleavage of poly-ADP-ribose polymerase (PARP), and involvement of caspase-independent pathways. Myriocin and fumonisin B1, specific inhibitors of key enzymes (serine palmitoyltransferase and dihydroceramide synthase, respectively) in de novo synthesis of sphingolipids, significantly protected cells from γT-induced DNA fragmentation, cytochrome c release, PARP cleavage, and the formation of active caspase 3. Compared with vehicle-treated controls, γT treatment led to pronounced dihydroceramide and dihydrosphingosine accumulation, which preceded morphological and biochemical manifestations of apoptosis. In contrast, ceramide and shpingosine levels did not increase until day 3, when substantial cell death took place. Our study demonstrates that γT and mixed vitamin E forms induce cell death by interrupting the de novo sphingolipid pathway in a prostate cancer cell line. Thus, certain vitamin E forms may be valuable as anticancer agents.</i><br>**Link:** [Source](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC535585/)<br>**Citations:** 
 
@@ -116,3 +129,10 @@ Vitamin E can not only work as an anti-oxidant but also as a pro-oxidant.[^2]
 [^10]: **Title:** []()<br>
 **Publication:** []()<br>
 **Archive:** [archive]()
+
+[^11]: **Title:** [Effectiveness of vitamin E in the treatment of diabetic neuropathy: systematic review and meta-analysis](https://doi.org/10.1007/s42000-025-00753-0)<br>
+**Publication:** Hormones<br>
+**Date:** 2026-01-13<br>
+**Study Type:** Human Study: Systematic Review and Meta-Analysis<br>
+**Author(s):** Alhajaji, Raghad, Hassan, Ahmed A., Al-Harahsheh, Manar Ahmad, Saber, Reem Rabie, Soliman, Marina Amgad, Eldin, Amr Mahmoud Alam, Sabry, Engy Sherif, Elgendy, Mena Ayman, Farouk, Ganna Hatem, El-basiony, Walaa Mokhtar<br>
+**Institution(s):** Faculty of Medicine, Ain Shams University, Cairo, Egypt, Sleep Medicine Fellowship, King Saud University Medical City, Riyadh, Saudi Arabia, Faculty of Medicine, Beni-Suef University, Beni Suef, Egypt, Faculty of Medicine, South Valley University, Qena, Egypt, Faculty of Medicine, Kafrelsheikh University Hospital, Kafrelsheikh, Egypt
