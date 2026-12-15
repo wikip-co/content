@@ -15,6 +15,8 @@ tags:
 - Diabetes
 - Dyslipidemia
 - Lipid Profile
+- Diabetic Neuropathy
+- Nerve Conduction
 ---
 
 **Vitamin E** (vitamin-e) refers to a group of eight fat soluble organic compounds that include four tocopherols (alpha, beta, delta, gamma) and four tocotrienols (alpha, beta, delta, gamma).
@@ -90,6 +92,12 @@ Vitamin E induces cell death in lung cancer cells by interrupting sphingolipid s
 
 Vitamin E induces cell death in human prostate cancer cells by interrupting sphingolipid synthesis.[^1]
 
+### Diabetic Peripheral Neuropathy
+
+- In adults with diabetic peripheral neuropathy, a review of five randomized trials (660 participants) reported higher sensory nerve conduction velocities with tocotrienol-rich vitamin E versus placebo in the sural nerve (mean difference 1.77 m/s, 95% CI 0.80 to 2.74) and median nerve (1.53 m/s, 95% CI 0.44 to 2.63).[^12]
+- Tibial motor nerve conduction velocity increased by 1.47 m/s versus placebo (95% CI 0.36 to 2.58).[^12]
+- The review found no change in nerve action potential amplitudes or HbA1c and called for longer trials assessing pain, gait and quality of life.[^12]
+
 ## Adverse Reactions
 
 Vitamin E can not only work as an anti-oxidant but also as a pro-oxidant.[^2]
@@ -97,6 +105,7 @@ Vitamin E can not only work as an anti-oxidant but also as a pro-oxidant.[^2]
 - Higher doses of vitamin E may cause tissue toxicity and an increased level of inflammation and oxidative stress in the kidney and liver.[^2]
 - The intake of high single doses of vitamin E can have detrimental effects, such as a higher risk for cardiovascular diseases and prostate cancer and even higher mortality.[^2]
 - Taking supplements with high doses of vitamin E is not recommended.[^2]
+- Trials of vitamin E for diabetic peripheral neuropathy reported similar adverse event rates in the vitamin E and placebo groups.[^12]
 
 [^7]
 
@@ -132,3 +141,10 @@ Vitamin E can not only work as an anti-oxidant but also as a pro-oxidant.[^2]
 **Date:** 2025-07-18<br>
 **Study Type:** Systematic Review and Meta-Analysis<br>
 **Author(s):** Karimi, Mehdi, Karimi, Mohammad Amin, Fayedeh, Farzad, Ziyafati Kafi, Fatemeh, Kazemi, Kimia, Jahangiri, Sharareh, Asbaghi, Omid
+
+[^12]: **Title:** [Effectiveness of vitamin E in the treatment of diabetic neuropathy: systematic review and meta-analysis](https://doi.org/10.1007/s42000-025-00753-0)<br>
+**Publication:** Hormones<br>
+**Date:** 2026-01-13<br>
+**Study Type:** Human Study: Systematic Review and Meta-Analysis<br>
+**Author(s):** Alhajaji, Raghad, Hassan, Ahmed A., Al-Harahsheh, Manar Ahmad, Saber, Reem Rabie, Soliman, Marina Amgad, Eldin, Amr Mahmoud Alam, Sabry, Engy Sherif, Elgendy, Mena Ayman, Farouk, Ganna Hatem, El-basiony, Walaa Mokhtar<br>
+**Institution(s):** Faculty of Medicine, Ain Shams University, Cairo, Egypt, Sleep Medicine Fellowship, King Saud University Medical City, Riyadh, Saudi Arabia, Faculty of Medicine, Beni-Suef University, Beni Suef, Egypt, Faculty of Medicine, South Valley University, Qena, Egypt, Faculty of Medicine, Kafrelsheikh University Hospital, Kafrelsheikh, Egypt
