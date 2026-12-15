@@ -147,4 +147,5 @@ Vitamin E can not only work as an anti-oxidant but also as a pro-oxidant.[^2]
 **Date:** 2026-01-13<br>
 **Study Type:** Human Study: Systematic Review and Meta-Analysis<br>
 **Author(s):** Alhajaji, Raghad, Hassan, Ahmed A., Al-Harahsheh, Manar Ahmad, Saber, Reem Rabie, Soliman, Marina Amgad, Eldin, Amr Mahmoud Alam, Sabry, Engy Sherif, Elgendy, Mena Ayman, Farouk, Ganna Hatem, El-basiony, Walaa Mokhtar<br>
-**Institution(s):** Faculty of Medicine, Ain Shams University, Cairo, Egypt, Sleep Medicine Fellowship, King Saud University Medical City, Riyadh, Saudi Arabia, Faculty of Medicine, Beni-Suef University, Beni Suef, Egypt, Faculty of Medicine, South Valley University, Qena, Egypt, Faculty of Medicine, Kafrelsheikh University Hospital, Kafrelsheikh, Egypt
+**Institution(s):** Faculty of Medicine, Ain Shams University, Cairo, Egypt, Sleep Medicine Fellowship, King Saud University Medical City, Riyadh, Saudi Arabia, Faculty of Medicine, Beni-Suef University, Beni Suef, Egypt, Faculty of Medicine, South Valley University, Qena, Egypt, Faculty of Medicine, Kafrelsheikh University Hospital, Kafrelsheikh, Egypt<br>
+**Evidence note:** These findings come from the abstract. We could not check the full methods or results. See the linked study for details.

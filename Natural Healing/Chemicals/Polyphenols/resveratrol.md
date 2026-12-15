@@ -35,6 +35,7 @@ tags:
 - Low Back Pain
 - Nucleus Pulposus
 ---
+
 **Resveratrol** is a type of natural phenol produced by several plants. 
 
 ## Healing Properties
@@ -225,6 +226,10 @@ Resveratrol exerts protective effects on nucleus pulposus (NP) cells through mul
 
 Evidence suggests that resveratrol acts synergistically on multiple targets and pathways to intervene in key pathological processes of IVDD.[^17]
 
+### Pulmonary Fibrosis
+
+- In animal models, pulmonary fibrosis scores were lower with resveratrol than with control (SMD −2.30, 95% CI −2.80 to −1.79), with substantial heterogeneity (I² = 76%) and possible publication bias.[^19]
+
 ## Synergistic Effects
 
 ### Nicotinamide adenine dinucleotide (NAD+)
@@ -296,3 +301,9 @@ The NAD+ precursors Nicotinic acid and Nicotinamide, when administered with Resv
 **Study Type:** In Vitro Cell Study (PANC1 and SW1990 pancreatic cancer cell lines)<br>
 **Author(s):** Guotai Wang, Yuan Yuan, Yi Tang, Qingyong Ma, He Jiang<br>
 **Source:** [Nature](https://www.nature.com/articles/s41598-026-44216-x), [PDF](https://www.nature.com/articles/s41598-026-44216-x_reference.pdf)
+
+[^19]: **Title:** [Protective effects and mechanism of resveratrol in animal models of pulmonary fibrosis: a preclinical systematic review and meta-analysis](https://doi.org/10.3389/fphar.2025.1666698)<br>
+**Publication:** Frontiers in Pharmacology<br>
+**Date:** 2025-09-29<br>
+**Study Type:** Systematic Review and Meta-Analysis<br>
+**Author(s):** Yin, Yajie, Jia, Nan, Luo, Hui, Feng, Xinglin, He, Xin, Huang, Ju, Wang, Fei

@@ -34,6 +34,7 @@ tags:
 - Testicular Hemorrhage
 - Vascular Dementia
 ---
+
 **Astaxanthin** is a keto-carotenoid. It belongs to a larger class of chemical compounds known as terpenes built from five carbon precursors, isopentenyl diphosphate, and dimethylallyl diphosphate.
 
 ## Healing Properties
@@ -106,6 +107,14 @@ In human keratinocytes, astaxanthin effectively protected against UV-induced inf
 ### Vision (eyesight)
 
 Patients treated with lutein/zeaxanthin and astaxanthin together with antioxidants nutrients were more likely to report clinically meaningful stabilization/improvements in Visual Acuity, Contrast Sensitivity, and visual function through 24 months compared with non-treated subjects.[^7]
+
+### Anti-inflammatory effect on IL-6 levels
+
+- In adults hospitalized with community-acquired pneumonia, IL-6 fell more with adjunctive astaxanthin than with placebo over 7 days (P < 0.001).[^11]
+
+### Hospital length of stay
+
+- Hospital stay did not differ significantly between the astaxanthin and placebo groups.[^11]
 
 ## Disease / Symptom Treatment
 
@@ -265,3 +274,9 @@ Astaxanthin protects the organs against the toxic effects of nicotine.[^1]
 **Author(s):** Giuseppina Malcangi, Angelo Michele Inchingolo, Lucia Casamassima, Irma Trilli, Laura Ferrante, Marialuisa Longo, Francesco Inchingolo, Grazia Marinelli, Andrea Palermo, Gianna Dipalma, Alessio Danilo Inchingolo<br>
 **Institutions:** Interdisciplinary Department of Medicine, University of Bari "Aldo Moro", Bari, Italy; Department of Biomedical, Surgical and Dental Sciences, Milan University, Milan, Italy; Department of Experimental Medicine, University of Salento, Lecce, Italy<br>
 **Link:** [Source](https://www.mdpi.com/1422-0067/27/2/700)
+
+[^11]: **Title:** [The anti-inflammatory and antioxidant effects of astaxanthin as an adjunctive therapy in community-acquired pneumonia: a randomized controlled trial](https://doi.org/10.3389/fphar.2025.1621308)<br>
+**Publication:** Frontiers in Pharmacology<br>
+**Date:** 2025-08-07<br>
+**Study Type:** Human Study: Randomized Controlled Trial<br>
+**Author(s):** Youssef, Fatma Makram, Ateyya, Hayam, Hanna Samy, Amir Eskander, Elmokadem, Eman Mohamed

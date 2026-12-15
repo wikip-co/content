@@ -1,6 +1,6 @@
 ---
 title: Green Tea
-tags: 
+tags:
 - Anorexigenic
 - Anticholinesterase
 - Antibacterial
@@ -28,6 +28,7 @@ tags:
 - Skin Health
 - UV Protection
 ---
+
 **Green Tea** (Camellia sinensis)
 
 ## Healing Properties
@@ -140,6 +141,10 @@ Hyperpigmentation in Caucasian and Asian skin is markedly associated with photoa
 The phenolic constituents in green tea, including EGCG and gallic acid, have been shown to inhibit the pigment synthesis and tyrosinase expression.[^8]
 
 The decreased melanin production of green tea was mediated via the inhibitory effect of two melanogenic enzyme activities, tyrosinase and TRP-2, in the melanin biosynthesis pathway.[^8]
+
+### Tumor Volume in Hormone-Dependent Cancers
+
+- In rodent models, green tea preparations reduced pooled tumor volume (Hedges’ g = −2.332, 95% CI −3.067 to −1.596) with significant heterogeneity, but EGCG showed no significant effect in the uterine cancer subgroup.[^12]
 
 
 ## Disease / Symptom Treatment
@@ -315,3 +320,9 @@ Both EGCG and standardized green tea extract can increase CD206 expression, but 
 **Study Type:** Systematic Review<br>
 **Author(s):** Elisha Rosalyn Rosdah, Eka Febri Zulissetiana, Irfannuddin Irfannuddin<br>
 **Institutions:** Universitas Sriwijaya, Palembang, Indonesia; Universitas Indo Global Mandiri, Palembang, Indonesia
+
+[^12]: **Title:** [A systematic review and meta-analysis of the effects of green tea extracts and polyphenols in female hormone-dependent cancers for benefit-risk evaluation](https://doi.org/10.3389/fonc.2025.1579470)<br>
+**Publication:** Frontiers in Oncology<br>
+**Date:** 2025 Sep 22<br>
+**Study Type:** Systematic Review and Meta-Analysis<br>
+**Author(s):** Jin-jing He, Yan-fang Zhang, Ze-huang He, Lei Zheng

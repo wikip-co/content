@@ -119,4 +119,5 @@ Potential therapeutic strategy for prevention or treatment of osteoporosis.
 **Publication:** Clinical and Experimental Dermatology<br>
 **Date:** 2025-08-20<br>
 **Study Type:** Systematic Review and Meta-Analysis<br>
-**Author(s):** Lin, Ho-Wei, Tam, Ka-Wai, Huang, Yu-Chen
+**Author(s):** Lin, Ho-Wei, Tam, Ka-Wai, Huang, Yu-Chen<br>
+**Evidence note:** These findings come from the abstract. We could not check the full methods or results. See the linked study for details.
