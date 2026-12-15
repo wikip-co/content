@@ -20,7 +20,9 @@ tags:
 - Oral Health
 - Skin Health
 - Wound Healing
+- Periodontitis
 ---
+
 **Aloe** is a succulent plant cultivated throughout the world.
 
 ## Healing Properties
@@ -170,6 +172,12 @@ Aloe vera extracts hold great potential for the treatment of inflammatory diseas
 
 The sterols present in Aloe Vera extracts are able to reduce edema inflammation by up to 37%.[^3]
 
+### Periodontitis
+
+- In trials of scaling and root planing for periodontitis, adding Aloe vera improved probing depth at three months versus scaling and root planing alone (standardized mean difference 0.64, 95% CI 0.37 to 0.92, four studies).[^11]
+- At six months, the difference in probing depth between groups was no longer statistically significant (standardized mean difference 0.33, 95% CI −0.03 to 0.70, p = 0.07, two studies).[^11]
+- Adjunctive Aloe vera reduced bleeding on probing at three and six months, with substantial variation in the size of the effect across trials.[^11]
+
 [^1]: **Title:** [Is Incorporation of Aloe Vera Encapsulated By Chitosan Nano-Spheres To Compomer A Valid Antibacterial Approach? An In-Vitro Study](https://www.iosrjournals.org/iosr-jdms/papers/Vol17-issue6/Version-9/D1706091626.pdf)<br>
 **Publication:** [IOSR Journal of Dental and Medical Sciences](https://www.iosrjournals.org/iosr-jdms.html)<br>
 **Date:** June 2018<br>
@@ -249,3 +257,9 @@ The sterols present in Aloe Vera extracts are able to reduce edema inflammation 
 **Author(s):** <br>
 **Institutions:** <br>
 **Copy:** [archive](https://ipfs.io/ipfs/), [archive-mirror](https://cloudflare-ipfs.com/ipfs/)
+
+[^11]: **Title:** [Do Adjunctive Therapies with Natural Products Improve Periodontal Clinical Parameters After Non-Surgical Treatment? A Systematic Review and Meta-Analysis](https://doi.org/10.3390/ijms27052394)<br>
+**Publication:** International Journal of Molecular Sciences<br>
+**Date:** 2026-03-04<br>
+**Study Type:** Systematic Review and Meta-Analysis<br>
+**Author(s):** Rafael Scaf de Molon, Joao Victor Soares Rodrigues, Erica Dorigatti de Avila, Davi da Silva Barbirato, Joao Pedro Franco Moura, Gabriele Vanzela Monteiro, Marcos Vinicius Alves, Leticia Helena Theodoro, Rolando Vernal, Wim Teughels
