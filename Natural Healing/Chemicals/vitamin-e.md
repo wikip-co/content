@@ -12,7 +12,13 @@ tags:
 - Antioxidant
 - Photoprotective
 - UV Skin Protection
+- Diabetes
+- Dyslipidemia
+- Lipid Profile
+- Diabetic Neuropathy
+- Nerve Conduction
 ---
+
 **Vitamin E** (vitamin-e) refers to a group of eight fat soluble organic compounds that include four tocopherols (alpha, beta, delta, gamma) and four tocotrienols (alpha, beta, delta, gamma).
 
 ## Healing Properties
@@ -67,6 +73,12 @@ Vitamin E Reduces inflammation.
 
 A lower concentration of several biomarkers of inflammation in the liver have been observed in mice.[^2]
 
+### Lipid Profile in Diabetes
+
+- In randomized trials in people with diabetes, vitamin E lowered total cholesterol by a weighted mean of 5.20 mg/dL versus control (95% CI for the difference −7.60 to −2.80, I² = 89.4%, low certainty).[^11]
+- Vitamin E lowered LDL cholesterol by a weighted mean of 4.21 mg/dL (95% CI for the difference −7.32 to −1.09, I² = 92%, moderate certainty).[^11]
+- Across trials in people with diabetes, neither triglycerides nor HDL cholesterol differed significantly between the vitamin E and control groups.[^11]
+
 ## Disease / Symptom Treatment
 
 ### Colon Cancer
@@ -80,6 +92,12 @@ Vitamin E induces cell death in lung cancer cells by interrupting sphingolipid s
 
 Vitamin E induces cell death in human prostate cancer cells by interrupting sphingolipid synthesis.[^1]
 
+### Diabetic Peripheral Neuropathy
+
+- In adults with diabetic peripheral neuropathy, a review of five randomized trials (660 participants) reported higher sensory nerve conduction velocities with tocotrienol-rich vitamin E versus placebo in the sural nerve (mean difference 1.77 m/s, 95% CI 0.80 to 2.74) and median nerve (1.53 m/s, 95% CI 0.44 to 2.63).[^12]
+- Tibial motor nerve conduction velocity increased by 1.47 m/s versus placebo (95% CI 0.36 to 2.58).[^12]
+- The review found no change in nerve action potential amplitudes or HbA1c and called for longer trials assessing pain, gait and quality of life.[^12]
+
 ## Adverse Reactions
 
 Vitamin E can not only work as an anti-oxidant but also as a pro-oxidant.[^2]
@@ -87,6 +105,7 @@ Vitamin E can not only work as an anti-oxidant but also as a pro-oxidant.[^2]
 - Higher doses of vitamin E may cause tissue toxicity and an increased level of inflammation and oxidative stress in the kidney and liver.[^2]
 - The intake of high single doses of vitamin E can have detrimental effects, such as a higher risk for cardiovascular diseases and prostate cancer and even higher mortality.[^2]
 - Taking supplements with high doses of vitamin E is not recommended.[^2]
+- Trials of vitamin E for diabetic peripheral neuropathy reported similar adverse event rates in the vitamin E and placebo groups.[^12]
 
 [^7]
 
@@ -116,3 +135,17 @@ Vitamin E can not only work as an anti-oxidant but also as a pro-oxidant.[^2]
 [^10]: **Title:** []()<br>
 **Publication:** []()<br>
 **Archive:** [archive]()
+
+[^11]: **Title:** [Effects of vitamin E administration on serum lipid profile in diabetic patients: a grade-assessed systematic review and dose–response meta-analysis of RCTs](https://doi.org/10.1186/s13098-025-01833-2)<br>
+**Publication:** Diabetology & Metabolic Syndrome<br>
+**Date:** 2025-07-18<br>
+**Study Type:** Systematic Review and Meta-Analysis<br>
+**Author(s):** Karimi, Mehdi, Karimi, Mohammad Amin, Fayedeh, Farzad, Ziyafati Kafi, Fatemeh, Kazemi, Kimia, Jahangiri, Sharareh, Asbaghi, Omid
+
+[^12]: **Title:** [Effectiveness of vitamin E in the treatment of diabetic neuropathy: systematic review and meta-analysis](https://doi.org/10.1007/s42000-025-00753-0)<br>
+**Publication:** Hormones<br>
+**Date:** 2026-01-13<br>
+**Study Type:** Human Study: Systematic Review and Meta-Analysis<br>
+**Author(s):** Alhajaji, Raghad, Hassan, Ahmed A., Al-Harahsheh, Manar Ahmad, Saber, Reem Rabie, Soliman, Marina Amgad, Eldin, Amr Mahmoud Alam, Sabry, Engy Sherif, Elgendy, Mena Ayman, Farouk, Ganna Hatem, El-basiony, Walaa Mokhtar<br>
+**Institution(s):** Faculty of Medicine, Ain Shams University, Cairo, Egypt, Sleep Medicine Fellowship, King Saud University Medical City, Riyadh, Saudi Arabia, Faculty of Medicine, Beni-Suef University, Beni Suef, Egypt, Faculty of Medicine, South Valley University, Qena, Egypt, Faculty of Medicine, Kafrelsheikh University Hospital, Kafrelsheikh, Egypt<br>
+**Evidence note:** These findings come from the abstract. We could not check the full methods or results. See the linked study for details.
