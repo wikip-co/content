@@ -12,7 +12,11 @@ tags:
 - Antioxidant
 - Photoprotective
 - UV Skin Protection
+- Diabetes
+- Dyslipidemia
+- Lipid Profile
 ---
+
 **Vitamin E** (vitamin-e) refers to a group of eight fat soluble organic compounds that include four tocopherols (alpha, beta, delta, gamma) and four tocotrienols (alpha, beta, delta, gamma).
 
 ## Healing Properties
@@ -67,6 +71,12 @@ Vitamin E Reduces inflammation.
 
 A lower concentration of several biomarkers of inflammation in the liver have been observed in mice.[^2]
 
+### Lipid Profile in Diabetes
+
+- In randomized trials in people with diabetes, vitamin E lowered total cholesterol by a weighted mean of 5.20 mg/dL versus control (95% CI for the difference −7.60 to −2.80, I² = 89.4%, low certainty).[^11]
+- Vitamin E lowered LDL cholesterol by a weighted mean of 4.21 mg/dL (95% CI for the difference −7.32 to −1.09, I² = 92%, moderate certainty).[^11]
+- Across trials in people with diabetes, neither triglycerides nor HDL cholesterol differed significantly between the vitamin E and control groups.[^11]
+
 ## Disease / Symptom Treatment
 
 ### Colon Cancer
@@ -116,3 +126,9 @@ Vitamin E can not only work as an anti-oxidant but also as a pro-oxidant.[^2]
 [^10]: **Title:** []()<br>
 **Publication:** []()<br>
 **Archive:** [archive]()
+
+[^11]: **Title:** [Effects of vitamin E administration on serum lipid profile in diabetic patients: a grade-assessed systematic review and dose–response meta-analysis of RCTs](https://doi.org/10.1186/s13098-025-01833-2)<br>
+**Publication:** Diabetology & Metabolic Syndrome<br>
+**Date:** 2025-07-18<br>
+**Study Type:** Systematic Review and Meta-Analysis<br>
+**Author(s):** Karimi, Mehdi, Karimi, Mohammad Amin, Fayedeh, Farzad, Ziyafati Kafi, Fatemeh, Kazemi, Kimia, Jahangiri, Sharareh, Asbaghi, Omid
