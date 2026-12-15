@@ -10,7 +10,10 @@ tags:
 - Collagen Protection
 - UV Protection
 - Lead Poisoning
+- Fertility
+- Male Infertility
 ---
+
 **Coenzyme-Q10**
 
 ## Healing Properties
@@ -44,6 +47,12 @@ Strong Antiinflammatory effects.[^1]
   - MMPs (Matrix Metalloproteinases) are enzymes activated by UV exposure or inflammation. MMPs contribute to the breakdown of collagen while inhibiting new collagen formation.[^3]
 
 ### Heart Health
+
+### Male Fertility
+
+- In randomized trials of men with idiopathic infertility, regimens containing coenzyme Q10 increased sperm concentration versus control (mean difference 10.22 million/mL, 95% CI 3.51 to 16.93).[^6]
+- Two trials reported higher odds of clinical pregnancy with coenzyme Q10 regimens than with control (odds ratio 6.02, 95% CI 1.97 to 18.41).[^6]
+- Only four of eight trials evaluated adverse events, and one trial of a combination antioxidant product reported mild symptoms including nausea and headache.[^6]
 
 ## Disease / Symptom Treatment
 
@@ -84,3 +93,10 @@ Strong Antiinflammatory effects.[^1]
 **Author(s):** <br>
 **Institutions:** <br>
 **Copy:** [archive](https://ipfs.io/ipfs/), [archive-mirror](https://cloudflare-ipfs.com/ipfs/)
+
+[^6]: **Title:** [Efficacy and Safety of Coenzyme Q10 in Idiopathic Male Infertility: A Systematic Review and Meta-Analysis of Randomized Trials](https://doi.org/10.5534/wjmh.250159)<br>
+**Publication:** World J Mens Health<br>
+**Date:** 2026-10<br>
+**Study Type:** Systematic Review and Meta-Analysis<br>
+**Author(s):** Syarif Bakri, Ramadan Saleh, Selahittin Cayan, Ponco Birowo, Widi Atmoko, Ahmad Taufik Fadillah Zainal, Moh Anfasa Giffari Makkaraka, Ashok Agarwal<br>
+**Institution(s):** Division of Urology, Department of Surgery, Faculty of Medicine, Hasanuddin University, Makassar, Indonesia, Global Andrology Forum, Global Andrology Foundation, Moreland Hills, OH, USA, Department of Dermatology, Venereology, & Andrology, Faculty of Medicine, Sohag University, Sohag, Egypt, Ajyal IVF Center, Ajyal Hospital, Sohag, Egypt, Department of Urology, University of Mersin School of Medicine, Mersin, Turkey
