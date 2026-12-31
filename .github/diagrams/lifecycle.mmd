@@ -1,0 +1,8 @@
+stateDiagram-v2
+    [*] --> Draft
+    Draft --> Review : Open PR
+    Review --> Closed : Close
+    Review --> Merged : Accept
+    Merged --> Requested : Markdown trigger
+    Requested --> Dispatched : Request accepted
+    Requested --> Failed : Request rejected
