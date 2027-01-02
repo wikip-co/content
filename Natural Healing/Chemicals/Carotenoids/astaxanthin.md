@@ -33,6 +33,8 @@ tags:
 - Skin Health
 - Testicular Hemorrhage
 - Vascular Dementia
+- Oral Photoprotection
+- UV Protection
 ---
 
 **Astaxanthin** is a keto-carotenoid. It belongs to a larger class of chemical compounds known as terpenes built from five carbon precursors, isopentenyl diphosphate, and dimethylallyl diphosphate.
@@ -99,6 +101,11 @@ Astaxanthin can increase peritubular capillary density (peritubular capillaries 
 - Astaxanthin upregulates vascular endothelial growth factor and downregulates thrombospondin levels.[^3]
 
 ### Skin Health
+
+- A meta-analysis found that oral astaxanthin supplementation improved skin moisture content (SMD 0.53; 95% CI 0.05–1.01) and elasticity (SMD 0.77; 95% CI 0.19–1.35) but did not significantly reduce wrinkle depth (SMD −0.26; 95% CI −0.58 to 0.06).[^12]
+- Astaxanthin has been investigated predominantly for hydration, elasticity, and wrinkle-related outcomes rather than standardized UV-challenge endpoints, and these outcomes should not be interpreted as direct evidence that it prevents UV-induced photodamage.[^12]
+- Available astaxanthin trials generally had small samples, were frequently conducted in healthy Japanese women, and often received commercial funding.[^12]
+- In a narrative review of oral photoprotection, astaxanthin was classified alongside strain-specific probiotics as a promising emerging strategy that currently lacks sufficient large-scale human validation for routine photoprotective endorsement.[^12]
 
 #### Photoprotective / UV Protection
 
@@ -280,3 +287,9 @@ Astaxanthin protects the organs against the toxic effects of nicotine.[^1]
 **Date:** 2025-08-07<br>
 **Study Type:** Human Study: Randomized Controlled Trial<br>
 **Author(s):** Youssef, Fatma Makram, Ateyya, Hayam, Hanna Samy, Amir Eskander, Elmokadem, Eman Mohamed
+
+[^12]: **Title:** [Oral Photoprotection Through Dietary Antioxidants and Bioactive Compounds: A Critical Narrative Review of Human Evidence on UV-Induced Skin Damage and Photoaging](https://doi.org/10.3390/nu18233994)<br>
+**Publication:** Nutrients<br>
+**Date:** 2026-11-28<br>
+**Study Type:** Narrative Review<br>
+**Author(s):** Eleni Andreou, Niki Tertipi, Eleni Sfyri, Vasiliki-Sofia Grech, Efstathios Rallis, Vasiliki Kefala, Andreou, Eleni, Tertipi, Niki, Sfyri, Eleni, Grech, Vasiliki-Sofia
