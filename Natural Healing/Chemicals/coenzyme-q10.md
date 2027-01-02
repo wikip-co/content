@@ -68,6 +68,10 @@ Strong Antiinflammatory effects.[^1]
 
 - Coenzyme Q10 showed no significant effect on depression severity measured by the BDI in patients with depression (mixed clinical populations), with 146 patients across three trials.[^7]
 
+### Migraine Attack Frequency and Duration
+
+- In migraine patients, Coenzyme Q10 supplementation across a wide range of doses has been associated with a decrease in the frequency and duration of migraine attacks, a reduction in nausea, a lower maximum pain during an attack, and fewer days with migraine, as reported in a narrative review.[^8]
+
 [^1]: **Title:** [Combination Therapy with Glucan and Coenzyme Q10 in Murine Experimental Autoimmune Disease and Cancer](http://ar.iiarjournals.org/content/38/6/3291.full)<br>
 **Publication:** [International Journal of Cancer Research and Treatment](http://ar.iiarjournals.org/)<br>
 **Date:** June 2018<br>
@@ -114,4 +118,11 @@ Strong Antiinflammatory effects.[^1]
 **Date:** 2025-08-20<br>
 **Study Type:** Systematic Review and Meta-Analysis<br>
 **Author(s):** Akwan, Rami, Elsharkawy, Muhammad M., Zrineh, Azzam, Amleh, Areen, Douden, Bashar, Alhouseini, Mays, Alsaeed, Layla, Eldesouki, Mohamed<br>
+**Evidence note:** These findings come from the abstract. We could not check the full methods or results. See the linked study for details.
+
+[^8]: **Title:** [Evaluating the Role of Coenzyme Q10 in Migraine Therapy—A Narrative Review](https://doi.org/10.3390/antiox14030318)<br>
+**Publication:** Antioxidants<br>
+**Date:** 2025-03-06<br>
+**Study Type:** Narrative Review<br>
+**Author(s):** Anna Fajkiel-Madajczyk, Michał Wiciński, Zuzanna Kurant, Józef Sławatycki, Maciej Słupski, Fajkiel-Madajczyk, Anna, Wiciński, Michał, Kurant, Zuzanna, Sławatycki, Józef, Słupski, Maciej<br>
 **Evidence note:** These findings come from the abstract. We could not check the full methods or results. See the linked study for details.
