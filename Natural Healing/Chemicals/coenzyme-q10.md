@@ -60,6 +60,14 @@ Strong Antiinflammatory effects.[^1]
 
 ### Heart Disease
 
+### Depression Severity on MADRS
+
+- Coenzyme Q10 improved depression severity on the MADRS compared with placebo in patients with depression (mixed clinical populations), with 158 patients across three trials.[^7]
+
+### Depression Severity on BDI
+
+- Coenzyme Q10 showed no significant effect on depression severity measured by the BDI in patients with depression (mixed clinical populations), with 146 patients across three trials.[^7]
+
 [^1]: **Title:** [Combination Therapy with Glucan and Coenzyme Q10 in Murine Experimental Autoimmune Disease and Cancer](http://ar.iiarjournals.org/content/38/6/3291.full)<br>
 **Publication:** [International Journal of Cancer Research and Treatment](http://ar.iiarjournals.org/)<br>
 **Date:** June 2018<br>
@@ -100,3 +108,10 @@ Strong Antiinflammatory effects.[^1]
 **Study Type:** Systematic Review and Meta-Analysis<br>
 **Author(s):** Syarif Bakri, Ramadan Saleh, Selahittin Cayan, Ponco Birowo, Widi Atmoko, Ahmad Taufik Fadillah Zainal, Moh Anfasa Giffari Makkaraka, Ashok Agarwal<br>
 **Institution(s):** Division of Urology, Department of Surgery, Faculty of Medicine, Hasanuddin University, Makassar, Indonesia, Global Andrology Forum, Global Andrology Foundation, Moreland Hills, OH, USA, Department of Dermatology, Venereology, & Andrology, Faculty of Medicine, Sohag University, Sohag, Egypt, Ajyal IVF Center, Ajyal Hospital, Sohag, Egypt, Department of Urology, University of Mersin School of Medicine, Mersin, Turkey
+
+[^7]: **Title:** [The effect of coenzyme Q10 supplementation on depressive symptoms and anxiety: a systematic review and meta-analysis of randomized controlled trials](https://doi.org/10.1007/s00228-025-03904-9)<br>
+**Publication:** European Journal of Clinical Pharmacology<br>
+**Date:** 2025-08-20<br>
+**Study Type:** Systematic Review and Meta-Analysis<br>
+**Author(s):** Akwan, Rami, Elsharkawy, Muhammad M., Zrineh, Azzam, Amleh, Areen, Douden, Bashar, Alhouseini, Mays, Alsaeed, Layla, Eldesouki, Mohamed<br>
+**Evidence note:** These findings come from the abstract. We could not check the full methods or results. See the linked study for details.
