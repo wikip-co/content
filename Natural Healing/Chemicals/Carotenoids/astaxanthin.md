@@ -123,6 +123,11 @@ Patients treated with lutein/zeaxanthin and astaxanthin together with antioxidan
 
 - Hospital stay did not differ significantly between the astaxanthin and placebo groups.[^11]
 
+### Exercise-Induced Oxidative Stress
+
+- In a meta-analysis of seven randomized controlled trials (188 participants), astaxanthin supplementation significantly reduced advanced oxidation protein products (AOPP; SMD = −1.06, 95% CI −1.49 to −0.62), indicating decreased protein-level oxidative stress.[^13]
+- Other exercise-related oxidative and injury biomarkers (MDA/TBARS, SOD, SH, CK, and IL-6) showed no significant changes with astaxanthin supplementation, and broader physiological or performance benefits remained unconfirmed.[^13]
+
 ## Disease / Symptom Treatment
 
 ### Chemotherapy
@@ -293,3 +298,10 @@ Astaxanthin protects the organs against the toxic effects of nicotine.[^1]
 **Date:** 2026-11-28<br>
 **Study Type:** Narrative Review<br>
 **Author(s):** Eleni Andreou, Niki Tertipi, Eleni Sfyri, Vasiliki-Sofia Grech, Efstathios Rallis, Vasiliki Kefala, Andreou, Eleni, Tertipi, Niki, Sfyri, Eleni, Grech, Vasiliki-Sofia
+
+[^13]: **Title:** [Effects of astaxanthin supplementation on exercise-induced oxidative stress: a systematic review and meta-analysis of randomized controlled trials](https://doi.org/10.1007/s13205-026-04730-1)<br>
+**Publication:** 3 Biotech<br>
+**Date:** 2026-02-17<br>
+**Study Type:** Systematic Review and Meta-Analysis<br>
+**Author(s):** You, Ting, Peng, Kejia, Zhao, Kai, Liu, Shuning, Sun, Fujian, Yu, Bizhu, Dou, Yue, Tang, Junhua, Jiang, Wei, Liu, Chang<br>
+**Evidence note:** These findings come from the abstract. We could not check the full methods or results. See the linked study for details.
