@@ -2,6 +2,9 @@
 title: Curcumin
 tags:
 - Bone Health
+- Anti-Inflammatory
+- Knee Osteoarthritis
+- C-Reactive Protein
 ---
 
 Curcumin is a natural polyphenolic compound extracted from the Turmeric (Curcuma longa) root.
@@ -13,6 +16,11 @@ Curcumin is a natural polyphenolic compound extracted from the Turmeric (Curcuma
 ### C-Reactive Protein Reduction in Prediabetes and Type 2 Diabetes
 
 - Curcumin supplementation significantly reduced C-reactive protein (SMD: −0.50) in individuals with prediabetes and type 2 diabetes, though publication bias was detected for CRP and the overall certainty of evidence was rated low due to substantial heterogeneity.[^4]
+
+### Anti-Inflammatory
+
+- In patients with knee osteoarthritis, curcumin significantly reduced serum CRP compared with placebo (SMD = -0.906, 95% CI = -1.543 ~ -0.269, P = 0.005), though sensitivity analyses indicated instability of the pooled result.[^5]
+- In patients with knee osteoarthritis, curcumin significantly reduced serum TNF-alpha compared with placebo (SMD = -0.921, 95% CI = -1.817 ~ -0.026, P = 0.044), though sensitivity analyses indicated instability.[^5]
 
 ## Disease / Symptom Treatment
 
@@ -71,3 +79,9 @@ Curcumin significantly improved bone biomechanical properties (maximum load, bre
 **Study Type:** Systematic Review and Meta-Analysis<br>
 **Author(s):** Bahari, Hossein, Omidian, Kosar, Asadi, Zahra, Golafrouz, Haniyeh, Rafiei, Hossein<br>
 **Evidence note:** These findings come from the abstract. We could not check the full methods or results. See the linked study for details.
+
+[^5]: **Title:** [Effects of curcumin on serum inflammatory biomarkers in patients with knee osteoarthritis: a systematic review and meta-analysis of randomized controlled trials](https://doi.org/10.1186/s12906-025-04951-6)<br>
+**Publication:** BMC Complementary Medicine and Therapies<br>
+**Date:** 2025-07-04<br>
+**Study Type:** Systematic Review and Meta-Analysis<br>
+**Author(s):** Hsueh, Han-Chien, Ho, Guan-Ru, Tzeng, Shiang I., Liang, Kai-Hsiang, Horng, Yi-Shiung
