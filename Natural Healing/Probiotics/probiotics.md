@@ -103,6 +103,10 @@ Potential therapeutic strategy for prevention or treatment of osteoporosis.
 - At 12 weeks, patients taking oral probiotics had fewer acne lesions in total than controls (mean difference −10.4 lesions, 95% CI −16.2 to −4.51).[^3]
 - The review reported no major adverse effects in the included studies.[^3]
 
+### Pediatric Diarrhea Treatment
+
+- In children with diarrhea, adding Chinese patent medicine to probiotics yielded a higher total effective rate than probiotics alone (OR 4.35, 3.70–5.00), though certainty of evidence was very low for all efficacy outcomes.[^4]
+
 [^1]: 
 **Title:** [Fermentation Technology as a Driver of Human Brain Expansion](https://doi.org/10.20944/preprints202010.0135.v1)<br>
 **Publication:** [Preprints](https://www.preprints.org/)<br>
@@ -120,4 +124,11 @@ Potential therapeutic strategy for prevention or treatment of osteoporosis.
 **Date:** 2025-08-20<br>
 **Study Type:** Systematic Review and Meta-Analysis<br>
 **Author(s):** Lin, Ho-Wei, Tam, Ka-Wai, Huang, Yu-Chen<br>
+**Evidence note:** These findings come from the abstract. We could not check the full methods or results. See the linked study for details.
+
+[^4]: **Title:** [Efficacy and safety of Chinese patent medicine combined with probiotics in treating pediatric diarrhea: a systematic review and network meta-analysis](https://doi.org/10.3389/fped.2026.1986482)<br>
+**Publication:** Frontiers in Pediatrics<br>
+**Date:** 2026/12/16<br>
+**Study Type:** Systematic Review and Meta-Analysis<br>
+**Author(s):** Yu, Yihui, Sheng, Yifei, Yang, Zhen, Li, Yan<br>
 **Evidence note:** These findings come from the abstract. We could not check the full methods or results. See the linked study for details.
