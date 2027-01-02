@@ -37,6 +37,9 @@ tags:
 - Liver Fibrosis
 - Hepatoprotective
 - Antifibrotic
+- Postmenopausal Health
+- Bone Health
+- Pain Management
 ---
 
 **Resveratrol** is a type of natural phenol produced by several plants. 
@@ -122,6 +125,10 @@ The consumption of grape juice, together with physical exercise, may be able to 
 ### Hepatoprotective
 
 - In animal models, resveratrol significantly reduced ALT levels versus controls (SMD: −4.61, 95% CI: −5.48 to −3.74, p < 0.001) across 36 studies (n = 555), with high heterogeneity (I² = 87.9%).[^20]
+
+### Cognition and Mood
+
+- In postmenopausal women, resveratrol supplementation had no significant effect on cognition and memory, mood (depression and overall mood), metabolic parameters (glucose, insulin, HOMA-IR, triglycerides, total cholesterol, LDL-C, HDL-C), blood pressure, sleep disturbance, menopausal symptoms, or SF-36 quality of life compared to placebo.[^21]
 
 ## Disease / Symptom Treatment
 
@@ -241,6 +248,10 @@ Evidence suggests that resveratrol acts synergistically on multiple targets and 
 
 - In animal models, pulmonary fibrosis scores were lower with resveratrol than with control (SMD −2.30, 95% CI −2.80 to −1.79), with substantial heterogeneity (I² = 76%) and possible publication bias.[^19]
 
+### Pain
+
+- The authors noted that the observed reductions in pain scores for resveratrol in postmenopausal women, while statistically significant, may not meet the threshold for substantial clinical benefit given the small effect sizes.[^21]
+
 ## Synergistic Effects
 
 ### Nicotinamide adenine dinucleotide (NAD+)
@@ -324,3 +335,9 @@ The NAD+ precursors Nicotinic acid and Nicotinamide, when administered with Resv
 **Date:** 2025-09-19<br>
 **Study Type:** Systematic Review and Meta-Analysis<br>
 **Author(s):** Luo, Dehua, Shang, Zhoubiao, He, Qingying, Ke, Jianlong, Xian, Qiqi, Dai, Shunxin, Sun, Sheng, Xiong, Shaoquan
+
+[^21]: **Title:** [Effects of resveratrol on postmenopausal women: a systematic review and meta-analysis](https://doi.org/10.3389/fphar.2025.1588284)<br>
+**Publication:** Frontiers in Pharmacology<br>
+**Date:** 2025-07-23<br>
+**Study Type:** Systematic Review and Meta-Analysis<br>
+**Author(s):** Wu, Weidong, Meng, Tianwei, Jin, Fangfang, Li, Junwei, Huang, Jiahao, Guo, Zhuang, Yu, Miao, Zhou, Yanyan
