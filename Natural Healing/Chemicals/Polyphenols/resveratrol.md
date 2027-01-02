@@ -34,6 +34,9 @@ tags:
 - Spine Health
 - Low Back Pain
 - Nucleus Pulposus
+- Liver Fibrosis
+- Hepatoprotective
+- Antifibrotic
 ---
 
 **Resveratrol** is a type of natural phenol produced by several plants. 
@@ -111,6 +114,14 @@ Beverages Rich in Resveratrol and Physical Activity Attenuate Metabolic Changes 
 Grape juice can help lower lipid peroxidation (fat oxidation), interleukin-6 (IL6) concentration and systolic blood pressure (SBP) while also positivley increasing healthy gut microbiota.[^9]
 
 The consumption of grape juice, together with physical exercise, may be able to promote beneficial metabolic changes even in the presence of a traditional High Fat Diet.[^9]
+
+### Antifibrotic
+
+- In animal models, resveratrol significantly suppressed TGF-β expression versus controls (SMD: −5.68, 95% CI: −7.10 to −4.26, p < 0.001) across 18 studies (n = 329), with high heterogeneity (I² = 90.3%).[^20]
+
+### Hepatoprotective
+
+- In animal models, resveratrol significantly reduced ALT levels versus controls (SMD: −4.61, 95% CI: −5.48 to −3.74, p < 0.001) across 36 studies (n = 555), with high heterogeneity (I² = 87.9%).[^20]
 
 ## Disease / Symptom Treatment
 
@@ -307,3 +318,9 @@ The NAD+ precursors Nicotinic acid and Nicotinamide, when administered with Resv
 **Date:** 2025-09-29<br>
 **Study Type:** Systematic Review and Meta-Analysis<br>
 **Author(s):** Yin, Yajie, Jia, Nan, Luo, Hui, Feng, Xinglin, He, Xin, Huang, Ju, Wang, Fei
+
+[^20]: **Title:** [The efficacy of resveratrol in the treatment of liver fibrosis: a systematic review and meta-analysis of preclinical studies](https://doi.org/10.3389/fnut.2025.1606603)<br>
+**Publication:** Frontiers in Nutrition<br>
+**Date:** 2025-09-19<br>
+**Study Type:** Systematic Review and Meta-Analysis<br>
+**Author(s):** Luo, Dehua, Shang, Zhoubiao, He, Qingying, Ke, Jianlong, Xian, Qiqi, Dai, Shunxin, Sun, Sheng, Xiong, Shaoquan
