@@ -39,6 +39,7 @@ tags:
 - Bioavailability
 - SARS-CoV-2
 ---
+
 **Quercetin** is a plant flavonol from the flavonoid group of polyphenols.  It is widely distributed among different fruits and vegetables.[^1]
 
 ## Dietary Sources
@@ -248,6 +249,10 @@ Isoquercetin improved motor functions in acute spinal cord injury.[^1]
 
 #### Huntington’s disease
 
+### Lung Injury in ALI/ARDS
+
+- In animal models of ALI/ARDS, quercetin reduced lung injury scores. Heterogeneity, risk of bias and uncertainty in small-study-effect assessments limit confidence in effect magnitude.[^11]
+
 ## Synergistic Effects
 
 ### Nicotinamide adenine dinucleotide (NAD+)
@@ -306,3 +311,10 @@ The NAD+ precursors Nicotinic acid and Nicotinamide, when administered with Quer
 **Abstract:** Quercetin, a naturally occurring flavonoid widely distributed in fruits, vegetables, and medicinal plants, has attracted considerable attention as a safe and affordable therapeutic candidate for the prevention and management of lifestyle and age-related diseases. Extensive evidence demonstrates that quercetin exerts potent antioxidant, anti-inflammatory, antiviral, chemoprotective, and immunomodulatory effects through modulation of multiple signalling pathways, including Nrf2, AMPK, SIRT1, NF-κB, Wnt/β-catenin, and p53. Clinical studies further suggest possible benefits in COPD, sarcoidosis, hyperuricemia, cardiovascular disease, and SARS-CoV-2 infection, although results remain heterogeneous. Poor aqueous solubility, extensive metabolism, and low oral bioavailability continue to limit clinical translation.<br>
 **Source URL:** [https://www.sciencedirect.com/science/article/abs/pii/S2950199726003496](https://www.sciencedirect.com/science/article/abs/pii/S2950199726003496)<br>
 **DOI:** [10.1016/j.prenap.2026.100836](https://doi.org/10.1016/j.prenap.2026.100836)
+
+[^11]: **Title:** [Pharmacological effects and mechanisms of quercetin in animal models of ALI and ARDS: a systematic review and meta-analysis](https://doi.org/10.3389/fmed.2026.2003595)<br>
+**Publication:** Frontiers in Medicine<br>
+**Date:** 2026/12/23<br>
+**Study Type:** Systematic Review and Meta-Analysis<br>
+**Author(s):** Cui, Yan, Sima, Mingwei, Ma, Kejia, Yu, Ziyang, Fang, Zhengyuan, Liu, Jiayu, Liu, Jingjing, Bi, Yan, Yue, Donghui<br>
+**Evidence note:** These findings come from the abstract. We could not check the full methods or results. See the linked study for details.
