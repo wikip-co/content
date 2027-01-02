@@ -10,6 +10,7 @@ tags:
 - UV Light Protection
 - Rheumatoid Arthritis
 ---
+
 **Lycopene** is a bright red carotenoid hydrocarbon found in tomatoes and other red fruits and vegetables, such as red carrots, watermelons, grapefruits, and papayas, but it is not present in strawberries or cherries. Foods that are not red may also contain lycopene, such as asparagus and parsley.[^1]
 
 ## Composition
@@ -69,3 +70,18 @@ Lycopene protects against UV-induced erythema in humans.[^1]
 **Institution(s):** <br>
 **Abstract:** <br>
 [Archive Link](https://ipfs.io/ipfs/) -->
+
+### Oral Homogenous Leukoplakia Improvement
+
+- In patients with oral homogenous leukoplakia, lycopene was associated with greater overall clinical and histologic improvement according to a meta-analysis, though the included studies demonstrated a range of moderate to low risk of bias.[^3]
+
+### Oral Leukoplakia Lesion Size
+
+- In patients with oral homogenous leukoplakia, lycopene showed no significant difference for reduction in lesion size according to a meta-analysis, though the included studies demonstrated a range of moderate to low risk of bias.[^3]
+
+[^3]: **Title:** [Efficacy of Lycopene in Oral Leukoplakia Management: A Systematic Review and Meta-Analysis](https://doi.org/10.1007/s12070-026-06407-w)<br>
+**Publication:** Indian Journal of Otolaryngology and Head & Neck Surgery<br>
+**Date:** 2026-02-17<br>
+**Study Type:** Systematic Review and Meta-Analysis<br>
+**Author(s):** Shaw, Amar Kumar, Rizwan, Mahwish, Jadhav, Abhijeet V., Rao, Prashant, priyadarshini, Smita R., Das, Sovesh<br>
+**Evidence note:** These findings come from the abstract. We could not check the full methods or results. See the linked study for details.
