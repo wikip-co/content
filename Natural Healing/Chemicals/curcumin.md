@@ -10,6 +10,10 @@ Curcumin is a natural polyphenolic compound extracted from the Turmeric (Curcuma
 
 ### Bone Health
 
+### C-Reactive Protein Reduction in Prediabetes and Type 2 Diabetes
+
+- Curcumin supplementation significantly reduced C-reactive protein (SMD: −0.50) in individuals with prediabetes and type 2 diabetes, though publication bias was detected for CRP and the overall certainty of evidence was rated low due to substantial heterogeneity.[^4]
+
 ## Disease / Symptom Treatment
 
 ### Osteoperosis
@@ -60,3 +64,10 @@ Curcumin significantly improved bone biomechanical properties (maximum load, bre
 **Date:** 2025 Jul 18<br>
 **Study Type:** Human Study: Randomized Controlled Trial<br>
 **Author(s):** Asieh Mansour, Hamid Reza Rahimi, Hadis Gerami, Atie Sadat Khorasanian, Amir Hossein Esmaeili, Atefeh Amrollahi Bioky, Mohammad Reza Mohajeri-Tehrani, Hamid Reza Fateh, Sayed Mahmoud Sajjadi-Jazi
+
+[^4]: **Title:** [Efficacy of curcumin/turmeric on inflammation and oxidative stress in prediabetes and type 2 diabetes: a systematic review and dose–response meta-analysis](https://doi.org/10.1007/s10787-025-02038-9)<br>
+**Publication:** Inflammopharmacology<br>
+**Date:** 2025-11-15<br>
+**Study Type:** Systematic Review and Meta-Analysis<br>
+**Author(s):** Bahari, Hossein, Omidian, Kosar, Asadi, Zahra, Golafrouz, Haniyeh, Rafiei, Hossein<br>
+**Evidence note:** These findings come from the abstract. We could not check the full methods or results. See the linked study for details.
