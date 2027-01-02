@@ -27,6 +27,12 @@ tags:
 - Weight Loss
 - Skin Health
 - UV Protection
+- Mood Disorders
+- Depression
+- Anxiety
+- Stress
+- Sleep Quality
+- BDNF
 ---
 
 **Green Tea** (Camellia sinensis)
@@ -150,6 +156,10 @@ The decreased melanin production of green tea was mediated via the inhibitory ef
 
 - Green tea supplementation in adults exposed to exercise who were overweight did not significantly change creatine kinase.[^13]
 
+### Brain-Derived Neurotrophic Factor
+
+- No studies found a statistically significant effect of green tea or its bioactive compounds on BDNF.[^14]
+
 
 ## Disease / Symptom Treatment
 
@@ -233,6 +243,10 @@ Both EGCG and standardized green tea extract can increase CD206 expression, but 
 ### Body Mass Index in Overweight Adults
 
 - Green tea supplementation in adults exposed to exercise who were overweight resulted in a significant decrease in body mass index.[^13]
+
+### Depression
+
+- In a systematic review of thirteen RCTs, green tea, GTE, L-theanine, and EGCG may improve mood disorder symptomology, particularly symptoms of depression.[^14]
 
 [^1]: **Title:** [Epigallocatechin-3-gallate remodels apolipoprotein A-I amyloid fibrils into soluble oligomers in the presence of heparin](http://dx.doi.org/10.1074/jbc.RA118.002038)<br>
 **Publication:** [Journal of Biological Chemistry](https://www.jbc.org/)<br>
@@ -341,3 +355,9 @@ Both EGCG and standardized green tea extract can increase CD206 expression, but 
 **Study Type:** Systematic Review and Meta-Analysis<br>
 **Author(s):** Shirkoohi, Nastaran Mahmoudi, Amin, Haniyeh Lorzadeh, Zebari, Salih M. S., Naeini, Fatemeh, Karimi, Parisa, Shab-Bidar, Sakineh, Djafarian, Kurosh<br>
 **Evidence note:** These findings come from the abstract. We could not check the full methods or results. See the linked study for details.
+
+[^14]: **Title:** [The Impact of Green Tea and Its Bioactive Compounds on Mood Disorder Symptomology and Brain Derived Neurotrophic Factor: A Systematic Review of Randomized Controlled Trials](https://doi.org/10.3390/biomedicines13071656)<br>
+**Publication:** Biomedicines<br>
+**Date:** 2025-07-07<br>
+**Study Type:** Systematic Review<br>
+**Author(s):** Aidan M. Cavanah, Laura A. Robinson, Madison L. Mattingly, Andrew D. Frugé, Cavanah, Aidan M., Robinson, Laura A., Mattingly, Madison L., Frugé, Andrew D.
