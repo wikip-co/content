@@ -146,6 +146,10 @@ The decreased melanin production of green tea was mediated via the inhibitory ef
 
 - In rodent models, green tea preparations reduced pooled tumor volume (Hedges’ g = −2.332, 95% CI −3.067 to −1.596) with significant heterogeneity, but EGCG showed no significant effect in the uterine cancer subgroup.[^12]
 
+### Creatine Kinase in Overweight Adults
+
+- Green tea supplementation in adults exposed to exercise who were overweight did not significantly change creatine kinase.[^13]
+
 
 ## Disease / Symptom Treatment
 
@@ -225,6 +229,10 @@ Recent studies have shown that M2 microglia assist neurogenesis in a post-stroke
 Green Tea with EGCG (Active Compound) Enhances the Expression of M2 phenotypes.[^9]
 
 Both EGCG and standardized green tea extract can increase CD206 expression, but standardized green tea extract outperforms EGCG.[^9]
+
+### Body Mass Index in Overweight Adults
+
+- Green tea supplementation in adults exposed to exercise who were overweight resulted in a significant decrease in body mass index.[^13]
 
 [^1]: **Title:** [Epigallocatechin-3-gallate remodels apolipoprotein A-I amyloid fibrils into soluble oligomers in the presence of heparin](http://dx.doi.org/10.1074/jbc.RA118.002038)<br>
 **Publication:** [Journal of Biological Chemistry](https://www.jbc.org/)<br>
@@ -326,3 +334,10 @@ Both EGCG and standardized green tea extract can increase CD206 expression, but 
 **Date:** 2025 Sep 22<br>
 **Study Type:** Systematic Review and Meta-Analysis<br>
 **Author(s):** Jin-jing He, Yan-fang Zhang, Ze-huang He, Lei Zheng
+
+[^13]: **Title:** [The effect of green tea supplementation on body composition, muscle damage, and maximal oxygen consumption: a systematic review and meta-analysis of clinical trials](https://doi.org/10.1007/s11332-025-01475-x)<br>
+**Publication:** Sport Sciences for Health<br>
+**Date:** 2025-07-05<br>
+**Study Type:** Systematic Review and Meta-Analysis<br>
+**Author(s):** Shirkoohi, Nastaran Mahmoudi, Amin, Haniyeh Lorzadeh, Zebari, Salih M. S., Naeini, Fatemeh, Karimi, Parisa, Shab-Bidar, Sakineh, Djafarian, Kurosh<br>
+**Evidence note:** These findings come from the abstract. We could not check the full methods or results. See the linked study for details.
